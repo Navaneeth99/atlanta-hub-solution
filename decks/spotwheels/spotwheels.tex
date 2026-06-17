@@ -1,0 +1,244 @@
+\documentclass[aspectratio=169,11pt]{beamer}
+
+\input{preamble.tex}
+
+\title{SpotWheels}
+\subtitle{Neighborhood micromobility hubs for Atlanta's first/last mile}
+\author{Cox Communications Hackathon · June 2026}
+\date{}
+
+\begin{document}
+
+% ── Act I: Tension ───────────────────────────────────────────────────────────
+
+\begin{frame}[plain]
+  \vfill
+  \begin{center}
+    {\fontsize{42}{46}\selectfont\bfseries\color{SpotGreen} SpotWheels\par}
+    \vspace{0.8em}
+    {\Large Neighborhood micromobility hubs\par}
+    \vspace{0.4em}
+    {\large\color{WarmGray} Atlanta first/last mile · June 2026\par}
+  \end{center}
+  \vfill
+\end{frame}
+
+\begin{frame}{A Southwest Atlanta resident walks 1.4\,mi to rail with no scooter within $\frac{1}{4}$\,mi}
+  \begin{columns}[T]
+    \begin{column}{0.52\textwidth}
+      \RaggedRight
+      Atlanta's bus routes are shrinking. Bike and pedestrian infrastructure is expanding. Micromobility \emph{could} fill the first/last-mile gap --- but only if devices sit near people's homes \textbf{and} near their destinations.
+    \end{column}
+    \begin{column}{0.44\textwidth}
+      \bigstat{1.5\,mi}{Median walk to nearest rail\\(lowest-income tracts)}
+      \vspace{0.5em}
+      \centering{\color{MARTARed}\bfseries 30.8\%} of those tracts have \textbf{zero} scooters within $\frac{1}{4}$\,mi
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{Growing last-mile access could put 1,470 more jobs within reach of Atlantans in poverty}
+  \begin{itemize}
+    \item MARTA Reach (March 2026) serves low-\emph{density} corridors --- not dense, car-poor neighborhoods along the rail spine
+    \item E-scooters are proven at scale ($\sim$1.5M trips/yr) but cluster where money is, not where need is
+    \item Lime charges \textbf{\$1.00 unlock + \$0.50/min} --- a 6-minute trip costs \$4.00, more than MARTA's \$2.50 fare
+  \end{itemize}
+\end{frame}
+
+\transitionslide{Two systems were built for density}{Not for the people left behind}
+
+% ── Act II: Investigation ────────────────────────────────────────────────────
+
+\begin{frame}{Scooters cluster in the urban core, not in low-income neighborhoods}
+  \begin{center}
+    \includegraphics[width=0.92\textwidth,height=0.72\textheight,keepaspectratio]{figures/scooter_transit_heatmap.png}
+  \end{center}
+  \vspace{-0.3em}
+  {\footnotesize\color{WarmGray} Parked scooter density · MARTA rail · lowest-income tracts (Q1). Peripheral blue areas lack scooter coverage.}
+\end{frame}
+
+\begin{frame}{MARTA Reach zones miss dense, car-poor neighborhoods}
+  \begin{center}
+    \includegraphics[width=0.92\textwidth,height=0.72\textheight,keepaspectratio]{figures/population_transit_reach.png}
+  \end{center}
+  \vspace{-0.3em}
+  {\footnotesize\color{WarmGray} Q1 population density · MARTA rail · Reach zones. High-density west/south tracts sit outside Reach.}
+\end{frame}
+
+\begin{frame}{Only 30.8\% of lowest-income residents live inside a Reach zone}
+  \bigstat{69.2\%}{of Q1 population is \textbf{outside} MARTA Reach}
+  \vspace{1em}
+  \begin{center}
+    \input{tables/table_headline_metrics.tex}
+  \end{center}
+\end{frame}
+
+\begin{frame}{The double gap compounds: no transit, no scooters, unaffordable fares}
+  \begin{columns}[T]
+    \begin{column}{0.48\textwidth}
+      \begin{itemize}
+        \item Walk 1.4\,mi to rail --- no scooter within $\frac{1}{4}$\,mi at home
+        \item No Reach van in dense Q1 neighborhoods
+        \item Lime fare (\$1 + \$0.50/min) exceeds MARTA base fare
+        \item 71\% of fatalities on 5.5\% of streets (HIN)
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \begin{block}{The peripheral resident}
+        Transit does not reach them. Micromobility does not either. The last mile stays broken.
+      \end{block}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\transitionslide{The barrier is placement}{Devices must be near homes and destinations}
+
+\begin{frame}{SpotWheels places neighborhood hubspots and pays riders to park there}
+  \begin{center}
+    \resizebox{0.95\textwidth}{!}{%
+    \begin{tikzpicture}[node distance=1.2cm]
+      \node[flowbox, minimum width=2.2cm, text width=2cm] (h) {Hub\\Placement};
+      \node[flowbox, minimum width=2.2cm, text width=2cm, right=of h] (p) {Park\\\& Earn};
+      \node[flowbox, minimum width=2.2cm, text width=2cm, right=of p] (o) {Operators\\Save};
+      \node[flowbox, minimum width=2.2cm, text width=2cm, right=of o] (c) {Cities\\Trust};
+      \draw[flowarrow] (h) -- (p);
+      \draw[flowarrow] (p) -- (o);
+      \draw[flowarrow] (o) -- (c);
+    \end{tikzpicture}%
+    }
+  \end{center}
+  \vspace{0.6em}
+  \begin{itemize}
+    \item Set up and maintain bikeshare hubspots at the neighborhood level
+    \item Incentivize hub parking --- \textbf{free 10-minute ride} for every 10 verified hub parks
+    \item Save operators retrieval and battery-swap labor
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{400 equity-weighted hubs sit at MARTA stops along bike corridors}
+  \begin{center}
+    \includegraphics[width=0.88\textwidth,height=0.72\textheight,keepaspectratio]{figures/figure_hub_placement.pdf}
+  \end{center}
+\end{frame}
+
+\begin{frame}{Improper parking costs operators, businesses, and cities}
+  \begin{columns}[T]
+    \begin{column}{0.32\textwidth}
+      \begin{beamercolorbox}[wd=\textwidth,sep=0.8em,rounded=true,shadow=false]{block body}
+        \centering\textbf{\color{SpotGreen}Operators}\\[0.4em]
+        \RaggedRight Battery swaps and retrieval cost more when scooters scatter. \$1,000 fine per violation. Only $\sim$28\% fully compliant.
+      \end{beamercolorbox}
+    \end{column}
+    \begin{column}{0.32\textwidth}
+      \begin{beamercolorbox}[wd=\textwidth,sep=0.8em,rounded=true,shadow=false]{block body}
+        \centering\textbf{\color{SpotGreen}Business}\\[0.4em]
+        \RaggedRight Higher ops costs pass through pricing. Workers in underserved areas face longer walks and higher fares.
+      \end{beamercolorbox}
+    \end{column}
+    \begin{column}{0.32\textwidth}
+      \begin{beamercolorbox}[wd=\textwidth,sep=0.8em,rounded=true,shadow=false]{block body}
+        \centering\textbf{\color{SpotGreen}Government}\\[0.4em]
+        \RaggedRight 6,808 enforcement actions in 6 months. $\sim$12\% of violations block ADA ramps --- mobility asset becomes barrier.
+      \end{beamercolorbox}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{SpotWheels hub pricing cuts the per-minute rate in half inside the zone}
+  \begin{columns}[T]
+    \begin{column}{0.52\textwidth}
+      \small
+      \begin{tabular}{@{}lcc@{}}
+        \toprule
+        & \textbf{Lime} & \textbf{SpotWheels} \\
+        \midrule
+        Unlock & \$1.00 & \$1.00 \\
+        Per minute & \$0.50 & \textcolor{SpotGreen}{\textbf{\$0.25}} \\
+        6-min trip & \$4.00 & \textcolor{SpotGreen}{\textbf{\$2.50}} \\
+        Discount ends & --- & 10 min \emph{or} exit geofence \\
+        Hub loyalty & --- & Free 10-min ride / 10 parks \\
+        \bottomrule
+      \end{tabular}
+    \end{column}
+    \begin{column}{0.44\textwidth}
+      \begin{itemize}
+        \item Partner with Lime and Bird in underserved neighborhoods
+        \item Funded by city transit dollars and employer districts
+        \item Geofence around each hub keeps trips short
+      \end{itemize}
+      {\footnotesize Discount reverts to standard Lime pricing after 10 minutes or leaving the zone.}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{The app verifies parking and rewards responsible riders}
+  \begin{center}
+    \includegraphics[width=0.78\textwidth,height=0.68\textheight,keepaspectratio]{figures/app_mockup.jpeg}
+  \end{center}
+  \vspace{-0.2em}
+  {\footnotesize\color{WarmGray} Find hubs · geofence + photo verify · free 10-min ride every 10 hub parks}
+\end{frame}
+
+\begin{frame}{A skeptic would say: ``Just deploy more scooters in poor neighborhoods''}
+  \begin{columns}[T]
+    \begin{column}{0.48\textwidth}
+      \textbf{\color{MARTARed}The objection}
+      \begin{itemize}
+        \item Operators already lose margin on retrieval
+        \item Scattered fleet raises swap costs
+        \item Cities see sidewalk chaos, not equity
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \textbf{\color{SpotGreen}Our response}
+      \begin{itemize}
+        \item Hubs \emph{concentrate} supply where needed
+        \item Incentives align rider behavior with operator economics
+        \item Planned parking builds city trust --- not reactive enforcement
+      \end{itemize}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{Everyone wins when scooters stay at the hub}
+  \begin{columns}[T]
+    \begin{column}{0.32\textwidth}
+      \centering\textbf{Riders}\\[0.5em]
+      \RaggedRight \$0.25/min inside hub zones. Free 10-min ride every 10 hub parks.
+    \end{column}
+    \begin{column}{0.32\textwidth}
+      \centering\textbf{Operators}\\[0.5em]
+      \RaggedRight Lower swap and retrieval labor. Devices at known locations. Better permit standing.
+    \end{column}
+    \begin{column}{0.32\textwidth}
+      \centering\textbf{Cities}\\[0.5em]
+      \RaggedRight Planned parking solution. Wider labor pool. Equity-weighted hub placement.
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% ── Act III: Resolution ──────────────────────────────────────────────────────
+
+\begin{frame}{Pilot three corridors: West End, Lakewood, and Vine City}
+  \begin{itemize}
+    \item Deploy 10--15 hub corrals at rail stations bordering zero-scooter Q1 tracts
+    \item Launch Lime/Bird hub-zone pricing (\$0.25/min, 10-min cap) with Breeze Card integration
+    \item Measure: scooter availability, compliance rate, trip length, job-access delta
+  \end{itemize}
+\end{frame}
+
+\begin{frame}[plain]
+  \setbeamercolor{background canvas}{bg=DeepNavy}
+  \setbeamercolor{normal text}{fg=white}
+  \vfill
+  \begin{center}
+    {\fontsize{22}{28}\selectfont\bfseries SpotWheels closes Atlanta's last mile\par}
+    \vspace{0.6em}
+    {\fontsize{22}{28}\selectfont\bfseries by putting scooters where people live\par}
+    \vspace{0.6em}
+    {\fontsize{22}{28}\selectfont\bfseries --- and paying them to keep them there.\par}
+  \end{center}
+  \vfill
+\end{frame}
+
+\end{document}

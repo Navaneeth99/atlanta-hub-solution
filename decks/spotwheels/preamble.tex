@@ -1,0 +1,113 @@
+% SpotWheels Beamer preamble — original Atlanta micromobility theme
+\usetheme{default}
+\usecolortheme{default}
+\usefonttheme{professionalfonts}
+
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta}
+\usepackage{ragged2e}
+\usepackage{hyperref}
+
+% ── Palette ──────────────────────────────────────────────────────────────────
+\definecolor{SpotGreen}{HTML}{2A9D6A}
+\definecolor{SpotGreenDark}{HTML}{1F7A52}
+\definecolor{MARTARed}{HTML}{C41230}
+\definecolor{DeepNavy}{HTML}{1A2332}
+\definecolor{Charcoal}{HTML}{2E4057}
+\definecolor{WarmGray}{HTML}{64748B}
+\definecolor{Cream}{HTML}{F8FAFC}
+\definecolor{Gold}{HTML}{F5C518}
+\definecolor{AlertRed}{HTML}{DC2626}
+
+% ── Beamer colors ────────────────────────────────────────────────────────────
+\setbeamercolor{background canvas}{bg=Cream}
+\setbeamercolor{normal text}{fg=Charcoal}
+\setbeamercolor{frametitle}{fg=Charcoal,bg=Cream}
+\setbeamercolor{title}{fg=Charcoal}
+\setbeamercolor{subtitle}{fg=WarmGray}
+\setbeamercolor{structure}{fg=SpotGreen}
+\setbeamercolor{alerted text}{fg=MARTARed}
+\setbeamercolor{block title}{fg=white,bg=SpotGreen}
+\setbeamercolor{block body}{fg=Charcoal,bg=white}
+
+% ── Typography ───────────────────────────────────────────────────────────────
+\setbeamerfont{title}{size=\LARGE,series=\bfseries}
+\setbeamerfont{subtitle}{size=\large}
+\setbeamerfont{frametitle}{size=\Large,series=\bfseries}
+\setbeamerfont{framesubtitle}{size=\normalsize}
+\setbeamerfont{normal text}{size=\large}
+
+% ── Remove default navigation clutter ────────────────────────────────────────
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}{%
+  \hfill\usebeamercolor[fg]{structure}\insertframenumber\,/\,\inserttotalframenumber\kern1em\vspace{0.5em}%
+}
+
+% ── Frame title: left rule ───────────────────────────────────────────────────
+\setbeamertemplate{frametitle}{%
+  \nointerlineskip%
+  \begin{beamercolorbox}[wd=\paperwidth,ht=2.4ex,dp=1.2ex,leftskip=0.3cm,rightskip=0.3cm]{frametitle}%
+    \begin{tikzpicture}[remember picture,overlay]%
+      \fill[SpotGreen] (0,-0.1) rectangle (0.15,1.1);%
+    \end{tikzpicture}%
+    \hspace{0.35cm}\insertframetitle%
+    \ifx\insertframesubtitle\@empty\else\\[0.2ex]{\usebeamerfont{framesubtitle}\usebeamercolor[fg]{subtitle}\insertframesubtitle}\fi%
+  \end{beamercolorbox}%
+}
+
+% ── Bullets: TikZ circles ────────────────────────────────────────────────────
+\setbeamertemplate{itemize item}{%
+  \begin{tikzpicture}[baseline=-0.5ex]%
+    \fill[SpotGreen] (0,0) circle (0.12);%
+  \end{tikzpicture}%
+}
+\setbeamertemplate{itemize subitem}{%
+  \begin{tikzpicture}[baseline=-0.5ex]%
+    \fill[WarmGray] (0,0) circle (0.08);%
+  \end{tikzpicture}%
+}
+\setlength{\leftmargini}{1.4em}
+
+% ── Section transition slide ─────────────────────────────────────────────────
+\newcommand{\transitionslide}[2]{%
+  \begingroup%
+  \setbeamercolor{background canvas}{bg=DeepNavy}%
+  \setbeamercolor{normal text}{fg=white}%
+  \begin{frame}[plain]%
+    \vfill%
+    \centering%
+    {\fontsize{28}{32}\selectfont\bfseries #1\par}%
+    \vspace{0.6em}%
+    {\large\color{white!70} #2\par}%
+    \vfill%
+  \end{frame}%
+  \endgroup%
+}
+
+% ── Big stat callout ─────────────────────────────────────────────────────────
+\newcommand{\bigstat}[2]{%
+  \begin{center}%
+    {\fontsize{48}{52}\selectfont\bfseries\color{SpotGreen} #1\par}%
+    \vspace{0.3em}%
+    {\large #2\par}%
+  \end{center}%
+}
+
+% ── TikZ styles (preamble only — no # in frames) ─────────────────────────────
+\tikzset{
+  flowbox/.style={
+    rectangle, draw=SpotGreen, thick, fill=white,
+    minimum width=2.6cm, minimum height=1.1cm,
+    text width=2.4cm, align=center, font=\small
+  },
+  flowarrow/.style={->, thick, SpotGreen},
+  stakebox/.style={
+    rectangle, draw=WarmGray, fill=white,
+    minimum width=3.4cm, minimum height=2.2cm,
+    text width=3.2cm, align=center, font=\small
+  },
+}

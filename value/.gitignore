@@ -1,0 +1,14 @@
+# Secrets
+.env
+
+# Downloaded / generated data (regenerate via scripts)
+data/raw/
+data/processed/
+outputs/maps/
+outputs/tables/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/

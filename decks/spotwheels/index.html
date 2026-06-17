@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SpotWheels — Atlanta First/Last Mile</title>
+  <style>
+    :root {
+      --cream: #F8FAFC;
+      --white: #FFFFFF;
+      --charcoal: #2E4057;
+      --warm-gray: #64748B;
+      --spot-green: #2A9D6A;
+      --spot-green-dark: #1F7A52;
+      --marta-red: #C41230;
+      --deep-navy: #1A2332;
+      --border: rgba(46, 64, 87, 0.12);
+      --slide-pad-x: 28px;
+      --slide-pad-top: 14px;
+      --slide-pad-bottom: 44px;
+      --nav-h: 48px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html, body {
+      height: 100%;
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: var(--cream);
+      color: var(--charcoal);
+      overflow: hidden;
+      font-size: 17px;
+      line-height: 1.45;
+    }
+
+    .accent-bar {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--marta-red), var(--spot-green));
+      z-index: 200;
+    }
+
+    .deck {
+      width: 100vw;
+      height: 100vh;
+      position: relative;
+    }
+
+    .slide {
+      position: absolute;
+      inset: 0;
+      display: none;
+      flex-direction: column;
+      padding: var(--slide-pad-top) var(--slide-pad-x) var(--slide-pad-bottom);
+      background: var(--cream);
+      opacity: 0;
+      transition: opacity 0.25s ease;
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    .slide.active { display: flex; opacity: 1; }
+
+    /* Tighter padding on figure-heavy slides */
+    .slide--figure {
+      --slide-pad-top: 10px;
+      --slide-pad-x: 16px;
+      --slide-pad-bottom: 40px;
+    }
+
+    .frame-title {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 8px;
+      flex-shrink: 0;
+      width: 100%;
+    }
+
+    .frame-title::before {
+      content: "";
+      flex-shrink: 0;
+      width: 4px;
+      align-self: stretch;
+      min-height: 1.4em;
+      background: var(--spot-green);
+      border-radius: 1px;
+    }
+
+    .frame-title h2 {
+      font-size: 1.35rem;
+      font-weight: 700;
+      line-height: 1.2;
+      color: var(--charcoal);
+    }
+
+    .slide--figure .frame-title h2 {
+      font-size: 1.05rem;
+    }
+
+    .slide-body {
+      flex: 1 1 auto;
+      display: flex;
+      flex-direction: column;
+      min-height: 0;
+      overflow: hidden;
+    }
+
+    /* Fill vertical space on sparse text slides */
+    .slide--center .slide-body {
+      justify-content: center;
+    }
+
+    .slide-title-card {
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    .slide-title-card .brand {
+      font-size: 3rem;
+      font-weight: 800;
+      color: var(--spot-green);
+      letter-spacing: -0.02em;
+    }
+
+    .slide-title-card .subtitle {
+      font-size: 1.25rem;
+      margin-top: 10px;
+    }
+
+    .slide-title-card .meta {
+      font-size: 0.95rem;
+      color: var(--warm-gray);
+      margin-top: 8px;
+    }
+
+    .slide-transition,
+    .slide-closing {
+      background: var(--deep-navy);
+      color: var(--white);
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    .slide-transition h2 {
+      font-size: 1.6rem;
+      font-weight: 700;
+      line-height: 1.3;
+      max-width: 720px;
+    }
+
+    .slide-transition p {
+      font-size: 1.05rem;
+      color: rgba(255,255,255,0.7);
+      margin-top: 10px;
+    }
+
+    .slide-closing p {
+      font-size: 1.25rem;
+      font-weight: 700;
+      line-height: 1.45;
+      max-width: 780px;
+    }
+
+    .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; align-content: center; }
+    .cols-3 { grid-template-columns: repeat(3, 1fr); }
+    .cols-58-42 { grid-template-columns: 1.35fr 1fr; }
+
+    ul.bullets {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    ul.bullets li {
+      padding-left: 18px;
+      position: relative;
+      font-size: 1rem;
+    }
+
+    ul.bullets li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.5em;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--spot-green);
+    }
+
+    .bigstat { text-align: center; }
+    .bigstat .val {
+      font-size: 2.4rem;
+      font-weight: 800;
+      color: var(--spot-green);
+      line-height: 1;
+    }
+    .bigstat .val.red { color: var(--marta-red); }
+    .bigstat .lbl {
+      font-size: 0.95rem;
+      color: var(--warm-gray);
+      margin-top: 6px;
+    }
+
+    .stat-callout {
+      text-align: center;
+      margin-top: 10px;
+      font-size: 1rem;
+    }
+    .stat-callout strong.red { color: var(--marta-red); }
+
+    .block {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--spot-green);
+      border-radius: 0 6px 6px 0;
+      padding: 14px 16px;
+      font-size: 0.98rem;
+    }
+
+    .block-title {
+      font-weight: 700;
+      color: var(--spot-green);
+      margin-bottom: 6px;
+      font-size: 0.9rem;
+    }
+
+    .block-center { text-align: center; }
+
+    .card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 14px;
+    }
+
+    .card h3 {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--spot-green);
+      text-align: center;
+      margin-bottom: 8px;
+    }
+
+    .card p { font-size: 0.88rem; line-height: 1.45; }
+
+    .flow {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+
+    .flow-box {
+      border: 2px solid var(--spot-green);
+      background: var(--white);
+      border-radius: 5px;
+      padding: 8px 10px;
+      text-align: center;
+      font-size: 0.82rem;
+      min-width: 88px;
+      line-height: 1.25;
+    }
+
+    .flow-arrow { color: var(--spot-green); font-size: 1.1rem; font-weight: 700; }
+    .flow-vertical { font-size: 0.9rem; line-height: 1.5; }
+    .flow-vertical .arrow { color: var(--spot-green); }
+
+    /* ── Media fills all remaining slide height ── */
+    .figure-layout {
+      flex: 1 1 auto;
+      min-height: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .map-tabs {
+      display: flex;
+      gap: 6px;
+      flex-shrink: 0;
+      flex-wrap: wrap;
+    }
+
+    .map-tab {
+      background: var(--white);
+      border: 1px solid var(--border);
+      color: var(--warm-gray);
+      padding: 5px 10px;
+      border-radius: 5px;
+      font-size: 0.72rem;
+      cursor: pointer;
+    }
+
+    .map-tab.active {
+      background: var(--spot-green-dark);
+      border-color: var(--spot-green);
+      color: var(--white);
+    }
+
+    .media-stage {
+      flex: 1 1 auto;
+      min-height: 0;
+      width: 100%;
+      position: relative;
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      overflow: hidden;
+    }
+
+    .media-stage img,
+    .media-stage iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+      object-fit: contain;
+      object-position: center center;
+      background: var(--white);
+    }
+
+    .caption {
+      flex-shrink: 0;
+      font-size: 0.72rem;
+      color: var(--warm-gray);
+      line-height: 1.3;
+      padding: 0 2px;
+    }
+
+    table.metrics {
+      border-collapse: collapse;
+      width: 100%;
+      max-width: 600px;
+      margin: 12px auto 0;
+      background: var(--white);
+      border: 1px solid var(--border);
+      font-size: 0.88rem;
+    }
+
+    table.metrics th {
+      background: var(--spot-green);
+      color: var(--white);
+      padding: 8px 12px;
+      text-align: left;
+    }
+
+    table.metrics td {
+      padding: 7px 12px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    table.metrics tr:last-child td { border-bottom: none; }
+    table.metrics td:last-child { font-weight: 700; color: var(--spot-green); text-align: right; }
+
+    table.pricing {
+      border-collapse: collapse;
+      width: 100%;
+      font-size: 0.82rem;
+      background: var(--white);
+      border: 1px solid var(--border);
+    }
+
+    table.pricing th, table.pricing td {
+      padding: 7px 10px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+    }
+
+    table.pricing th { background: #eef6f1; font-weight: 600; }
+    table.pricing tr:last-child td { border-bottom: none; }
+    table.pricing .highlight { color: var(--spot-green); font-weight: 700; }
+
+    .pricing-note {
+      font-size: 0.82rem;
+      color: var(--warm-gray);
+      margin-top: 10px;
+      line-height: 1.4;
+    }
+
+    .label-red { color: var(--marta-red); font-weight: 700; }
+    .label-green { color: var(--spot-green); font-weight: 700; }
+    .prose { font-size: 1rem; line-height: 1.5; }
+
+    .nav {
+      position: fixed;
+      bottom: 10px;
+      right: 16px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      z-index: 100;
+    }
+
+    .nav button {
+      background: var(--white);
+      border: 1px solid var(--border);
+      color: var(--charcoal);
+      width: 34px;
+      height: 34px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .progress { font-size: 0.72rem; color: var(--warm-gray); }
+
+    @media (max-width: 900px) {
+      :root { --slide-pad-x: 14px; }
+      .cols, .cols-3, .cols-58-42 { grid-template-columns: 1fr; }
+      .frame-title h2 { font-size: 1.1rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="accent-bar"></div>
+  <div class="deck" id="deck">
+
+    <section class="slide slide-title-card active">
+      <div class="brand">SpotWheels</div>
+      <p class="subtitle">Neighborhood micromobility hubs</p>
+      <p class="meta">Atlanta first/last mile · Cox Communications Hackathon · June 2026</p>
+    </section>
+
+    <section class="slide slide--center">
+      <div class="frame-title"><h2>A Southwest Atlanta resident walks 1.4&nbsp;mi to rail with no scooter within &frac14;&nbsp;mi</h2></div>
+      <div class="slide-body cols">
+        <p class="prose">Atlanta's bus routes are shrinking. Bike and pedestrian infrastructure is expanding. Micromobility <em>could</em> fill the first/last-mile gap — but only if devices sit near people's homes <strong>and</strong> near their destinations.</p>
+        <div>
+          <div class="bigstat">
+            <div class="val">1.5&nbsp;mi</div>
+            <div class="lbl">Median walk to nearest rail (lowest-income tracts)</div>
+          </div>
+          <p class="stat-callout"><strong class="red">30.8%</strong> of those tracts have <strong>zero</strong> scooters within &frac14;&nbsp;mi</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide slide--center">
+      <div class="frame-title"><h2>Growing last-mile access could put 1,470 more jobs within reach of Atlantans in poverty</h2></div>
+      <div class="slide-body">
+        <ul class="bullets">
+          <li>MARTA Reach (March 2026) serves low-<em>density</em> corridors — not dense, car-poor neighborhoods along the rail spine</li>
+          <li>E-scooters are proven at scale (~1.5M trips/yr) but cluster where money is, not where need is</li>
+          <li>Lime charges <strong>$1.00 to unlock + $0.50/min</strong> — a 6-minute last-mile trip costs $4.00, more than MARTA's $2.50 fare</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="slide slide-transition">
+      <h2>Two systems were built for density</h2>
+      <p>Not for the people left behind</p>
+    </section>
+
+    <section class="slide slide--figure">
+      <div class="frame-title"><h2>Scooters cluster in the urban core, not in low-income neighborhoods</h2></div>
+      <div class="slide-body figure-layout">
+        <div class="media-stage">
+          <img src="figures/scooter_transit_heatmap.png" alt="Scooter density heatmap">
+        </div>
+        <p class="caption">Parked scooter density · MARTA rail · lowest-income tracts (Q1)</p>
+      </div>
+    </section>
+
+    <section class="slide slide--figure">
+      <div class="frame-title"><h2>MARTA Reach zones miss dense, car-poor neighborhoods</h2></div>
+      <div class="slide-body figure-layout">
+        <div class="media-stage">
+          <img src="figures/population_transit_reach.png" alt="Q1 population density with MARTA rail and Reach zones">
+        </div>
+        <p class="caption">Q1 population density · MARTA rail · Reach zones</p>
+      </div>
+    </section>
+
+    <section class="slide slide--center">
+      <div class="frame-title"><h2>Only 30.8% of lowest-income residents live inside a Reach zone</h2></div>
+      <div class="slide-body">
+        <div class="bigstat">
+          <div class="val red">69.2%</div>
+          <div class="lbl">of Q1 population is <strong>outside</strong> MARTA Reach</div>
+        </div>
+        <table class="metrics">
+          <thead><tr><th>Metric</th><th>Value</th></tr></thead>
+          <tbody>
+            <tr><td>Q1 tracts scooter-reachable (inflated by core)</td><td>69.2%</td></tr>
+            <tr><td>Median walk to nearest rail (Q1)</td><td>1.5 mi</td></tr>
+            <tr><td>Q1 population inside MARTA Reach</td><td>30.8%</td></tr>
+            <tr><td>Median distance to scooter (Q1 aggregate)</td><td>810 ft</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="slide slide--center">
+      <div class="frame-title"><h2>The double gap compounds: no transit, no scooters, unaffordable fares</h2></div>
+      <div class="slide-body cols">
+        <ul class="bullets">
+          <li>Walk 1.4&nbsp;mi to rail — no scooter within &frac14;&nbsp;mi at home</li>
+          <li>No Reach van in dense Q1 neighborhoods</li>
+          <li>Lime fare ($1 + $0.50/min) exceeds MARTA's $2.50 base fare</li>
+          <li>71% of fatalities on 5.5% of streets (HIN)</li>
+        </ul>
+        <div class="block">
+          <div class="block-title">The peripheral resident</div>
+          Transit does not reach them. Micromobility does not either. The last mile stays broken.
+        </div>
+      </div>
+    </section>
+
+    <section class="slide slide-transition">
+      <h2>The barrier is placement</h2>
+      <p>Devices must be near homes and destinations</p>
+    </section>
+
+    <section class="slide slide--center">
+      <div class="frame-title"><h2>SpotWheels places neighborhood hubspots and pays riders to park there</h2></div>
+      <div class="slide-body">
+        <div class="flow">
+          <div class="flow-box">Hub<br>Placement</div><span class="flow-arrow">→</span>
+          <div class="flow-box">Park<br>&amp; Earn</div><span class="flow-arrow">→</span>
+          <div class="flow-box">Operators<br>Save</div><span class="flow-arrow">→</span>
+          <div class="flow-box">Cities<br>Trust</div>
+        </div>
+        <ul class="bullets">
+          <li>Set up and maintain bikeshare hubspots at the neighborhood level</li>
+          <li>Incentivize hub parking — <strong>free 10-minute ride</strong> for every 10 verified hub parks</li>
+          <li>Save operators retrieval and battery-swap labor</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="slide slide--figure">
+      <div class="frame-title"><h2>400 equity-weighted hubs sit at MARTA stops along bike corridors</h2></div>
+      <div class="slide-body figure-layout">
+        <div class="map-tabs" id="mapTabs">
+          <button class="map-tab active" data-type="img" data-src="figures/figure_hub_placement.png">Hub Placement</button>
+          <button class="map-tab" data-type="iframe" data-src="../../proposed_solution/outputs/maps/02_hub_placement.html">Interactive: Hubs</button>
+          <button class="map-tab" data-type="iframe" data-src="../../proposed_solution/outputs/maps/01_isochrone_before.html">Before: MARTA</button>
+          <button class="map-tab" data-type="iframe" data-src="../../proposed_solution/outputs/maps/03_isochrone_after.html">After: Hubs</button>
+        </div>
+        <div class="media-stage" id="mediaStage">
+          <img id="hubMapImg" src="figures/figure_hub_placement.png" alt="Hub placement map">
+        </div>
+        <p class="caption">400 hubs · greedy max-coverage · OSM walk network · ARC 2025 bike lanes</p>
+      </div>
+    </section>
+
+    <section class="slide slide--center">
+      <div class="frame-title"><h2>Improper parking costs operators, businesses, and cities</h2></div>
+      <div class="slide-body cols cols-3">
+        <div class="card"><h3>Operators</h3><p>Battery swaps and retrieval cost more when scooters scatter. $1,000 fine per violation. Only ~28% fully compliant.</p></div>
+        <div class="card"><h3>Business</h3><p>Higher ops costs pass through pricing. Workers in underserved areas face longer walks and higher fares.</p></div>
+        <div class="card"><h3>Government</h3><p>6,808 enforcement actions in 6 months. ~12% of violations block ADA ramps.</p></div>
+      </div>
+    </section>
+
+    <section class="slide slide--center">
+      <div class="frame-title"><h2>SpotWheels hub pricing cuts the per-minute rate in half inside the zone</h2></div>
+      <div class="slide-body cols cols-58-42">
+        <table class="pricing">
+          <thead>
+            <tr><th></th><th>Lime (standard)</th><th>SpotWheels hub zone</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Unlock fee</td><td>$1.00</td><td class="highlight">$1.00</td></tr>
+            <tr><td>Per minute</td><td>$0.50</td><td class="highlight">$0.25</td></tr>
+            <tr><td>6-min trip cost</td><td>$4.00</td><td class="highlight">$2.50</td></tr>
+            <tr><td>Discount ends</td><td>—</td><td class="highlight">10 min <em>or</em> exit geofence</td></tr>
+            <tr><td>Hub loyalty</td><td>—</td><td class="highlight">Free 10-min ride every 10 hub parks</td></tr>
+          </tbody>
+        </table>
+        <div>
+          <ul class="bullets">
+            <li>Partner with Lime and Bird in underserved neighborhoods</li>
+            <li>Funded by city transit dollars and employer districts</li>
+            <li>Geofence around each hub keeps trips short — riders walk the last block</li>
+          </ul>
+          <p class="pricing-note">Discounted rate applies only inside the hub zone. Leaving the geofence or hitting 10 minutes reverts to standard Lime pricing.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide slide--figure">
+      <div class="frame-title"><h2>The app verifies parking and rewards responsible riders</h2></div>
+      <div class="slide-body figure-layout">
+        <div class="media-stage">
+          <img src="figures/app_mockup.jpeg" alt="SpotWheels app mockup">
+        </div>
+        <p class="caption">Find hubs · geofence + photo verify · earn free 10-min ride every 10 hub parks</p>
+      </div>
+    </section>
+
+    <section class="slide slide--center">
+      <div class="frame-title"><h2>A skeptic would say: &ldquo;Just deploy more scooters in poor neighborhoods&rdquo;</h2></div>
+      <div class="slide-body cols">
+        <div>
+          <p class="label-red" style="margin-bottom:8px;">The objection</p>
+          <ul class="bullets">
+            <li>Operators already lose margin on retrieval</li>
+            <li>Scattered fleet raises swap costs</li>
+            <li>Cities see sidewalk chaos, not equity</li>
+          </ul>
+        </div>
+        <div>
+          <p class="label-green" style="margin-bottom:8px;">Our response</p>
+          <ul class="bullets">
+            <li>Hubs <em>concentrate</em> supply where needed</li>
+            <li>Incentives align rider behavior with operator economics</li>
+            <li>Planned parking builds city trust</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide slide--center">
+      <div class="frame-title"><h2>Everyone wins when scooters stay at the hub</h2></div>
+      <div class="slide-body cols cols-3">
+        <div class="card"><h3>Riders</h3><p>$0.25/min inside hub zones. Free 10-min ride every 10 hub parks. Shorter, affordable trips.</p></div>
+        <div class="card"><h3>Operators</h3><p>Lower swap and retrieval labor. Devices at known locations.</p></div>
+        <div class="card"><h3>Cities</h3><p>Planned parking solution. Equity-weighted hub placement.</p></div>
+      </div>
+    </section>
+
+    <section class="slide slide--center">
+      <div class="frame-title"><h2>Pilot three corridors: West End, Lakewood, and Vine City</h2></div>
+      <div class="slide-body">
+        <ul class="bullets">
+          <li>Deploy 10–15 hub corrals at rail stations bordering zero-scooter Q1 tracts</li>
+          <li>Launch Lime/Bird hub-zone pricing ($0.25/min, 10-min cap) with Breeze Card integration</li>
+          <li>Measure: scooter availability, compliance rate, trip length, job-access delta</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="slide slide-closing">
+      <p>SpotWheels closes Atlanta's last mile<br>by putting scooters where people live<br>— and paying them to keep them there.</p>
+    </section>
+
+  </div>
+
+  <nav class="nav" aria-label="Slide navigation">
+    <button id="prev" aria-label="Previous">←</button>
+    <span class="progress" id="progress">1 / 18</span>
+    <button id="next" aria-label="Next">→</button>
+  </nav>
+
+  <script>
+    const slides = [...document.querySelectorAll('.slide')];
+    let current = 0;
+    const mediaStage = document.getElementById('mediaStage');
+    let activeIframe = null;
+
+    function showSlide(n) {
+      slides[current].classList.remove('active');
+      current = (n + slides.length) % slides.length;
+      slides[current].classList.add('active');
+      document.getElementById('progress').textContent = `${current + 1} / ${slides.length}`;
+    }
+
+    document.getElementById('prev').addEventListener('click', () => showSlide(current - 1));
+    document.getElementById('next').addEventListener('click', () => showSlide(current + 1));
+
+    document.addEventListener('keydown', (e) => {
+      if (['ArrowRight', ' ', 'PageDown'].includes(e.key)) { e.preventDefault(); showSlide(current + 1); }
+      if (['ArrowLeft', 'PageUp'].includes(e.key)) { e.preventDefault(); showSlide(current - 1); }
+      if (e.key === 'Home') { e.preventDefault(); showSlide(0); }
+      if (e.key === 'End') { e.preventDefault(); showSlide(slides.length - 1); }
+    });
+
+    function showMapMedia(type, src) {
+      const img = document.getElementById('hubMapImg');
+      if (activeIframe) { activeIframe.remove(); activeIframe = null; }
+
+      if (type === 'iframe') {
+        img.style.display = 'none';
+        activeIframe = document.createElement('iframe');
+        activeIframe.src = src;
+        activeIframe.title = 'Interactive map';
+        mediaStage.appendChild(activeIframe);
+      } else {
+        img.style.display = 'block';
+        img.src = src;
+      }
+    }
+
+    document.querySelectorAll('.map-tab').forEach(tab => {
+      tab.addEventListener('click', () => {
+        document.querySelectorAll('.map-tab').forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+        showMapMedia(tab.dataset.type, tab.dataset.src);
+      });
+    });
+
+    let touchStartX = 0;
+    document.addEventListener('touchstart', e => { touchStartX = e.changedTouches[0].screenX; });
+    document.addEventListener('touchend', e => {
+      const dx = e.changedTouches[0].screenX - touchStartX;
+      if (Math.abs(dx) > 50) showSlide(dx < 0 ? current + 1 : current - 1);
+    });
+  </script>
+</body>
+</html>

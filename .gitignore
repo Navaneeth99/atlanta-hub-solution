@@ -1,0 +1,17 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+
+# Large / regenerable data (optional — see note below)
+value/data/raw/
+cache/
+**/atlanta_walk_network.graphml
+
+# OS / editor
+.DS_Store
+Thumbs.db

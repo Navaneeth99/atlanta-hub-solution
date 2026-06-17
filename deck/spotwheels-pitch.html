@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SpotWheels — First &amp; Last Mile for Atlanta</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/theme/white.css" />
+  <style>
+    :root {
+      --sw-green: #2d6a4f;
+      --sw-green-light: #40916c;
+      --sw-green-pale: #d8f3dc;
+      --sw-navy: #1b263b;
+      --sw-orange: #e85d04;
+      --sw-gray: #6c757d;
+      --sw-cream: #f8f9fa;
+    }
+
+    .reveal {
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      color: var(--sw-navy);
+    }
+
+    .reveal h1, .reveal h2, .reveal h3 {
+      color: var(--sw-green);
+      font-weight: 700;
+      text-transform: none;
+      letter-spacing: -0.02em;
+    }
+
+    .reveal h1 { font-size: 2.4em; }
+    .reveal h2 { font-size: 1.55em; margin-bottom: 0.6em; }
+    .reveal h3 { font-size: 1.1em; color: var(--sw-navy); }
+
+    .reveal .slides section {
+      text-align: left;
+    }
+
+    .reveal .slides section.center-slide {
+      text-align: center;
+    }
+
+    .reveal .accent-bar {
+      width: 64px;
+      height: 4px;
+      background: var(--sw-green);
+      margin: 0 0 1rem 0;
+    }
+
+    .reveal .center-slide .accent-bar {
+      margin: 0 auto 1rem;
+    }
+
+    .reveal .subtitle {
+      color: var(--sw-gray);
+      font-size: 0.95em;
+      margin-top: 0.5em;
+    }
+
+    .reveal .tagline {
+      font-size: 1.15em;
+      color: var(--sw-navy);
+      max-width: 720px;
+      line-height: 1.5;
+    }
+
+    .reveal .stat-row {
+      display: flex;
+      gap: 1.5rem;
+      margin: 1.2rem 0;
+      flex-wrap: wrap;
+    }
+
+    .reveal .stat {
+      flex: 1;
+      min-width: 140px;
+      background: var(--sw-cream);
+      border-left: 4px solid var(--sw-green);
+      padding: 0.9rem 1rem;
+    }
+
+    .reveal .stat .num {
+      font-size: 2em;
+      font-weight: 700;
+      color: var(--sw-green);
+      line-height: 1.1;
+    }
+
+    .reveal .stat .lbl {
+      font-size: 0.72em;
+      color: var(--sw-gray);
+      margin-top: 0.3em;
+      line-height: 1.35;
+    }
+
+    .reveal .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.2rem;
+      align-items: start;
+    }
+
+    .reveal .three-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 1rem;
+    }
+
+    .reveal figure {
+      margin: 0;
+    }
+
+    .reveal figure img {
+      width: 100%;
+      height: auto;
+      border: 1px solid #dee2e6;
+    }
+
+    .reveal figcaption {
+      font-size: 0.55em;
+      color: var(--sw-gray);
+      margin-top: 0.4em;
+      line-height: 1.35;
+    }
+
+    .reveal .map-frame {
+      width: 100%;
+      height: 420px;
+      border: 1px solid #dee2e6;
+      background: var(--sw-cream);
+    }
+
+    .reveal .map-frame.tall { height: 480px; }
+
+    .reveal ul {
+      margin-left: 0;
+      list-style: none;
+    }
+
+    .reveal ul li {
+      position: relative;
+      padding-left: 1.2em;
+      margin-bottom: 0.55em;
+      font-size: 0.82em;
+      line-height: 1.45;
+    }
+
+    .reveal ul li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.55em;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--sw-green);
+    }
+
+    .reveal .pill {
+      display: inline-block;
+      background: var(--sw-green-pale);
+      color: var(--sw-green);
+      font-size: 0.65em;
+      font-weight: 600;
+      padding: 0.25em 0.7em;
+      border-radius: 999px;
+      margin-right: 0.4em;
+    }
+
+    .reveal .card {
+      background: var(--sw-cream);
+      padding: 1rem 1.1rem;
+      border-top: 3px solid var(--sw-green);
+    }
+
+    .reveal .card.warn {
+      border-top-color: var(--sw-orange);
+    }
+
+    .reveal .card h3 {
+      margin: 0 0 0.5em;
+      font-size: 0.85em;
+    }
+
+    .reveal .card p {
+      font-size: 0.72em;
+      margin: 0;
+      line-height: 1.45;
+      color: var(--sw-navy);
+    }
+
+    .reveal .flow {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      margin: 1rem 0;
+    }
+
+    .reveal .flow-step {
+      background: var(--sw-green-pale);
+      color: var(--sw-green);
+      font-size: 0.7em;
+      font-weight: 600;
+      padding: 0.5em 0.9em;
+      border-radius: 6px;
+    }
+
+    .reveal .flow-arrow {
+      color: var(--sw-gray);
+      font-size: 1.2em;
+    }
+
+    .reveal .closing {
+      background: var(--sw-green);
+      color: #fff !important;
+      padding: 2rem !important;
+      text-align: center !important;
+    }
+
+    .reveal .closing h2,
+    .reveal .closing p {
+      color: #fff !important;
+    }
+
+    .reveal .closing .accent-bar {
+      background: #fff;
+    }
+
+    .reveal .logo-text {
+      font-size: 0.7em;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--sw-green-light);
+      margin-bottom: 0.5em;
+    }
+
+    .reveal .mockup-img {
+      max-height: 460px;
+      width: auto;
+      margin: 0 auto;
+      display: block;
+    }
+
+    .reveal .small { font-size: 0.65em; color: var(--sw-gray); }
+
+    .reveal .section-label {
+      font-size: 0.55em;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--sw-green-light);
+      margin-bottom: 0.3em;
+    }
+  </style>
+</head>
+<body>
+  <div class="reveal">
+    <div class="slides">
+
+      <!-- 1. Title -->
+      <section class="center-slide" data-background-color="#f8f9fa">
+        <div class="logo-text">Cox Communications Hackathon · Atlanta</div>
+        <div class="accent-bar"></div>
+        <h1>SpotWheels</h1>
+        <p class="tagline" style="margin: 0 auto;">
+          Neighborhood micromobility hubs that connect Atlanta's expanding bike &amp; ped network
+          to the first and last mile — where buses have retreated and scooters never arrived.
+        </p>
+        <p class="subtitle" style="margin-top: 1.5em;">June 2026</p>
+      </section>
+
+      <!-- 2. The shift -->
+      <section>
+        <div class="section-label">The opportunity</div>
+        <div class="accent-bar"></div>
+        <h2>Bus routes are shrinking — bike &amp; ped infrastructure is expanding</h2>
+        <div class="two-col">
+          <div>
+            <ul>
+              <li>MARTA has cut bus service while rail and Reach zones leave dense, car-poor neighborhoods underserved.</li>
+              <li>Atlanta Regional Commission data shows growing bike lanes, greenways, and programmed facilities along key corridors.</li>
+              <li>Micromobility can bridge the gap — <em>if</em> devices are available where people live <strong>and</strong> where they need to go.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>The first / last mile problem</h3>
+            <p>
+              A rider may be 2.3 km from the nearest rail station. Without a scooter or bike at the doorstep,
+              transit stays out of reach — especially for low-income residents without a car.
+            </p>
+            <div class="stat-row" style="margin-top: 0.8rem;">
+              <div class="stat" style="min-width: 100px;">
+                <div class="num">2.3 km</div>
+                <div class="lbl">Median walk to rail in lowest-income tracts</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Barrier -->
+      <section>
+        <div class="section-label">The barrier</div>
+        <div class="accent-bar"></div>
+        <h2>Scooters must be near homes <em>and</em> near destinations — today they are neither</h2>
+        <div class="three-col">
+          <div class="card warn">
+            <h3>Supply desert</h3>
+            <p>Scooter fleets cluster in Midtown and Downtown. Peripheral low-income neighborhoods see almost no devices.</p>
+          </div>
+          <div class="card warn">
+            <h3>Transit mismatch</h3>
+            <p>MARTA Reach zones cover corridors with low ridership — not the dense, car-poor tracts along the rail spine.</p>
+          </div>
+          <div class="card warn">
+            <h3>Parking chaos</h3>
+            <p>Improper parking raises operator swap costs, triggers city enforcement, and blocks sidewalks for pedestrians.</p>
+          </div>
+        </div>
+        <p class="small" style="margin-top: 1em;">Source: GBFS snapshots · MARTA GTFS · ACS Census · MARTA Reach OTP zones</p>
+      </section>
+
+      <!-- 4. Value — scooter heatmap -->
+      <section>
+        <div class="section-label">Validated finding</div>
+        <div class="accent-bar"></div>
+        <h2>Scooter supply misses high-density, low-income neighborhoods outside the urban core</h2>
+        <figure>
+          <img src="../value/outputs/maps/scooter_transit_heatmap.png" alt="Scooter density heatmap with MARTA rail and lowest-income population" />
+          <figcaption>
+            Parked scooter density (hexbin, n=7,621) vs. MARTA rail and lowest-income tract population (bottom quartile).
+            Heat concentrates downtown; blue-shaded peripheral Q1 tracts are largely unserved.
+          </figcaption>
+        </figure>
+        <div class="stat-row">
+          <div class="stat">
+            <div class="num">30.8%</div>
+            <div class="lbl">of lowest-income tracts have <strong>zero</strong> scooters within 400 m</div>
+          </div>
+          <div class="stat">
+            <div class="num">56.9%</div>
+            <div class="lbl">of Q2 tracts have zero scooters within 400 m — worse than Q1 aggregate suggests</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Value — Reach gap -->
+      <section>
+        <div class="section-label">Validated finding</div>
+        <div class="accent-bar"></div>
+        <h2>MARTA Reach does not cover most low-income, population-dense residents</h2>
+        <figure>
+          <img src="../value/outputs/maps/population_transit_reach.png" alt="Population density of lowest-income tracts with MARTA rail and Reach zones" />
+          <figcaption>
+            Lowest-income tract population density (blue), MARTA rail (red), and Reach zones (orange outline).
+            Dense Q1 clusters in West, Southwest, and Southeast sit outside Reach.
+          </figcaption>
+        </figure>
+        <div class="stat-row">
+          <div class="stat">
+            <div class="num">30.8%</div>
+            <div class="lbl">of lowest-income population lives inside a Reach zone</div>
+          </div>
+          <div class="stat">
+            <div class="num">69.2%</div>
+            <div class="lbl">of Q1 population is <strong>outside</strong> Reach — the double-gap profile</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Solution intro -->
+      <section>
+        <div class="section-label">Our solution</div>
+        <div class="accent-bar"></div>
+        <h2>SpotWheels sets up and maintains neighborhood bikeshare hubspots — with incentives to park there</h2>
+        <div class="flow">
+          <span class="flow-step">Home</span>
+          <span class="flow-arrow">→</span>
+          <span class="flow-step">Neighborhood hub</span>
+          <span class="flow-arrow">→</span>
+          <span class="flow-step">MARTA / destination</span>
+          <span class="flow-arrow">→</span>
+          <span class="flow-step">Hub (park &amp; earn)</span>
+        </div>
+        <div class="two-col">
+          <ul>
+            <li><span class="pill">Operators</span> Save battery-swap and retrieval labor — devices cluster at known corrals.</li>
+            <li><span class="pill">Cities</span> Gain a planned parking solution that curbs sidewalk clutter and ADA violations.</li>
+            <li><span class="pill">Riders</span> Get predictable, affordable short trips in neighborhoods operators ignore.</li>
+          </ul>
+          <div class="card">
+            <h3>Hub placement criteria</h3>
+            <p>
+              Near MARTA stops · on or adjacent to bike lanes · ≥3 scooter capacity ·
+              equity-weighted (Q1 tracts 2×) · 10-minute walk coverage target.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Hub placement map -->
+      <section>
+        <div class="section-label">Hub network</div>
+        <div class="accent-bar"></div>
+        <h2>400 optimized hub sites anchor transit, bike infrastructure, and equity-weighted coverage</h2>
+        <iframe class="map-frame tall" src="../proposed_solution/outputs/maps/02_hub_placement.html" title="Hub placement map"></iframe>
+        <p class="small">Greedy max-coverage selection · MARTA stops + bike-lane offset candidates · OSM pedestrian network walksheds</p>
+      </section>
+
+      <!-- 8. Before isochrone -->
+      <section>
+        <div class="section-label">Access before hubs</div>
+        <div class="accent-bar"></div>
+        <h2>Today, most residents face a long walk to the nearest transit stop</h2>
+        <iframe class="map-frame" src="../proposed_solution/outputs/maps/01_isochrone_before.html" title="Walk time to MARTA before hubs"></iframe>
+      </section>
+
+      <!-- 9. After isochrone -->
+      <section>
+        <div class="section-label">Access after hubs</div>
+        <div class="accent-bar"></div>
+        <h2>Hubs extend the walkshed — transit, hub, or home within a 10-minute walk</h2>
+        <iframe class="map-frame" src="../proposed_solution/outputs/maps/03_isochrone_after.html" title="Walk time after hub placement"></iframe>
+      </section>
+
+      <!-- 10. Comparison dashboard -->
+      <section>
+        <div class="section-label">Coverage dashboard</div>
+        <div class="accent-bar"></div>
+        <h2>Network-walk isochrones show where hubs close the remaining gaps</h2>
+        <iframe class="map-frame tall" src="../proposed_solution/outputs/maps/04_comparison_dashboard.html" title="Coverage comparison dashboard"></iframe>
+      </section>
+
+      <!-- 11. Improper parking -->
+      <section>
+        <div class="section-label">Why parking matters</div>
+        <div class="accent-bar"></div>
+        <h2>Improper parking costs operators, businesses, and government — and blocks the sidewalk-to-transit chain</h2>
+        <div class="two-col">
+          <div>
+            <div class="card warn" style="margin-bottom: 0.8rem;">
+              <h3>Operators &amp; businesses</h3>
+              <p>
+                Scattered devices force longer retrieval routes and more battery swaps.
+                Literature compliance rates (~28% fully compliant) mean thousands of violations per snapshot —
+                each a $1,000 civil offense risk for operators.
+              </p>
+            </div>
+            <div class="card warn">
+              <h3>Government &amp; pedestrians</h3>
+              <p>
+                ~12% of violations obstruct ADA ramps and hydrants.
+                Atlanta logged 6,808 parking enforcement actions in the first 6 months of the permit program.
+                Mis-parked scooters turn a mobility asset into a barrier.
+              </p>
+            </div>
+          </div>
+          <div>
+            <div class="stat-row" style="flex-direction: column;">
+              <div class="stat">
+                <div class="num">~72%</div>
+                <div class="lbl">of scooters fail at least one parking rule (peer-city field studies)</div>
+              </div>
+              <div class="stat">
+                <div class="num">$1,000</div>
+                <div class="lbl">civil fine per device per offense — Atlanta Ord. 20-O-1174</div>
+              </div>
+              <div class="stat">
+                <div class="num">6,808</div>
+                <div class="lbl">enforcement actions in Atlanta's first 6 months (2019 SDMD report)</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 12. Partnership model -->
+      <section>
+        <div class="section-label">Go-to-market</div>
+        <div class="accent-bar"></div>
+        <h2>Partner with Lime &amp; Bird: subsidized rides in underserved zones, capped around each hub</h2>
+        <div class="two-col">
+          <ul>
+            <li><strong>Funding mix:</strong> City transit dollars + employer districts that need workers to show up reliably.</li>
+            <li><strong>Zone-capped discounts:</strong> Heavily discounted rides within a TBD price/zone radius around each hub — riders hop off and walk the last block.</li>
+            <li><strong>Short, predictable trips</strong> keep charging and collection costs low — preserving operator margin.</li>
+            <li><strong>Park-and-earn:</strong> Monetary incentives for returning devices to hubspots via the SpotWheels app.</li>
+          </ul>
+          <div class="card">
+            <h3>Economics at a glance</h3>
+            <p style="margin-bottom: 0.6em;">
+              Fewer violations → lower operator fines &amp; labor → city enforcement savings →
+              protected sidewalk access → higher transit ridership.
+            </p>
+            <div class="flow" style="margin: 0;">
+              <span class="flow-step">City transit $</span>
+              <span class="flow-arrow">+</span>
+              <span class="flow-step">Employer districts</span>
+              <span class="flow-arrow">→</span>
+              <span class="flow-step">Subsidized rides</span>
+              <span class="flow-arrow">→</span>
+              <span class="flow-step">Hub parking rewards</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 13. App mockup -->
+      <section class="center-slide">
+        <div class="section-label">Product</div>
+        <div class="accent-bar"></div>
+        <h2>The SpotWheels app: find hubs, park responsibly, earn ride credits</h2>
+        <img class="mockup-img" src="../hub_app/app mockup.jpeg" alt="SpotWheels app mockup showing hub map, parking verification, and reward confirmation" />
+        <p class="small" style="margin-top: 0.8em;">
+          Geofence + photo + GPS verification · $0.50 off next Lime/Bird ride · parking streak bonuses
+        </p>
+      </section>
+
+      <!-- 14. How it works -->
+      <section>
+        <div class="section-label">How it works</div>
+        <div class="accent-bar"></div>
+        <h2>Three stakeholders, one coordinated system</h2>
+        <div class="three-col">
+          <div class="card">
+            <h3>Rider</h3>
+            <p>Opens app → finds nearest hub with open spots → rides subsidized scooter → parks at hub → earns credit toward next trip.</p>
+          </div>
+          <div class="card">
+            <h3>Operator (Lime / Bird)</h3>
+            <p>Devices cluster at corrals → fewer swap trips → lower enforcement risk → subsidized demand in new neighborhoods.</p>
+          </div>
+          <div class="card">
+            <h3>City &amp; employers</h3>
+            <p>Planned parking reduces 311 burden → transit dollars reach underserved corridors → workers arrive reliably.</p>
+          </div>
+        </div>
+        <div class="stat-row" style="margin-top: 1.2rem;">
+          <div class="stat">
+            <div class="num">400</div>
+            <div class="lbl">hub sites optimized across Atlanta</div>
+          </div>
+          <div class="stat">
+            <div class="num">2×</div>
+            <div class="lbl">equity weight for lowest-income tract coverage</div>
+          </div>
+          <div class="stat">
+            <div class="num">800 m</div>
+            <div class="lbl">10-minute walk threshold for hub access</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 15. Closing -->
+      <section class="closing center-slide" data-background-color="#2d6a4f">
+        <div class="accent-bar"></div>
+        <h2>SpotWheels turns Atlanta's bike &amp; ped expansion into real first-mile access — with hubs neighbors trust and operators can afford.</h2>
+        <p style="font-size: 0.85em; margin-top: 1.5em; opacity: 0.9;">
+          Partner with us to pilot hubspots in Atlanta's scooter deserts.
+        </p>
+      </section>
+
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.js"></script>
+  <script>
+    Reveal.initialize({
+      hash: true,
+      slideNumber: "c/t",
+      width: 1280,
+      height: 720,
+      margin: 0.08,
+      transition: "slide",
+      controls: true,
+      progress: true,
+    });
+  </script>
+</body>
+</html>
