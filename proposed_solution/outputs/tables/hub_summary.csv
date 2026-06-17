@@ -1,0 +1,401 @@
+hub_id,stop_name,stop_type,candidate_type,is_rail,bike_dist_m,dist_to_stop_m,pop_within_800m,walk_radius_m,min_scooters,rationale
+HUB-001,10TH ST NE @ JUNIPER ST NE,bus,stop,False,6.758344875893857,0,7291,400,3,"bus stop hub; on bike lane; covers ~7,291 residents"
+HUB-002,PIEDMONT AVE SE @ ELLIS ST NE,bus,stop,False,6.303114212727643,0,5043,400,3,"bus stop hub; on bike lane; covers ~5,043 residents"
+HUB-003,NORTH AVE NW @ CENTENNIAL OLYMPIC PARK DR,bus,stop,False,45.61481346373432,0,5016,400,3,"bus stop hub; on bike lane; covers ~5,016 residents"
+HUB-004,NORTH AVE @ PENN AVE,bus,stop,False,115.73003859767358,0,5007,400,3,"bus stop hub; 116 m from bike lane; covers ~5,007 residents"
+HUB-005,MCDANIEL ST SW @ FULTON ST SW,bus,stop,False,8.29553348548388,0,4964,400,3,"bus stop hub; on bike lane; covers ~4,964 residents"
+HUB-006,10TH ST NW @ HOLLY ST NW,bus,stop,False,185.9511781551242,0,3868,400,3,"bus stop hub; 186 m from bike lane; covers ~3,868 residents"
+HUB-007,MARTIN L KING JR DR NW @ PASCHAL BLVD SW,bus,stop,False,142.17498125374237,0,3842,400,3,"bus stop hub; 142 m from bike lane; covers ~3,842 residents"
+HUB-008,RALPH MCGILL BLVD NE @ FELTON DR NE,bus,stop,False,170.5556473138979,0,3678,400,3,"bus stop hub; 171 m from bike lane; covers ~3,678 residents"
+HUB-009,ATLANTA STUDENT MOVEMENT BLVD @ EUHARLEE ST SW,bus,stop,False,481.06657185594605,0,3401,400,3,"bus stop hub; no nearby bike lane; covers ~3,401 residents"
+HUB-010,PEACHTREE RD NW @ 2820,bus,stop,False,587.3879548085378,0,3375,400,3,"bus stop hub; no nearby bike lane; covers ~3,375 residents"
+HUB-011,PEACHTREE RD NE @ OAK VALLEY RD NE (bike lane),bus,bike_lane,False,20.034419734191527,20,3058,400,3,"bike-lane hub; on bike lane; covers ~3,058 residents"
+HUB-012,PRYOR RD @ ARTHUR LANGFORD JUNIOR PL SW,bus,stop,False,336.27172461350636,0,3031,400,3,"bus stop hub; no nearby bike lane; covers ~3,031 residents"
+HUB-013,BUFORD HWY NE @ 3567,bus,stop,False,753.267046933979,0,3008,400,3,"bus stop hub; no nearby bike lane; covers ~3,008 residents"
+HUB-014,BOULEVARD NE @ MORGAN ST NE,bus,stop,False,489.85923759516777,0,4049,400,3,"bus stop hub; no nearby bike lane; covers ~4,049 residents"
+HUB-015,IVAN ALLEN JUNIOR BLVD @ WILLIAMS ST (bike lane),bus,bike_lane,False,13.990077312759606,14,2968,400,3,"bike-lane hub; on bike lane; covers ~2,968 residents"
+HUB-016,17TH ST NW @ VILLAGE ST,bus,stop,False,3.0744230016877827,0,2939,400,3,"bus stop hub; on bike lane; covers ~2,939 residents"
+HUB-017,SIDNEY MARCUS BLVD @ PINE TREE RD NE,bus,stop,False,302.88532794545813,0,2933,400,3,"bus stop hub; no nearby bike lane; covers ~2,933 residents"
+HUB-018,DESERT DR @ 3140,bus,stop,False,1578.9297962266853,0,2734,400,3,"bus stop hub; no nearby bike lane; covers ~2,734 residents"
+HUB-019,RALPH MCGILL BLVD NE @ ASHLEY AVE NE,bus,stop,False,202.993867238128,0,2688,400,3,"bus stop hub; 203 m from bike lane; covers ~2,688 residents"
+HUB-020,BELLEMEADE AVE @ NORTHSIDE DR,bus,stop,False,237.98153405636987,0,2661,400,3,"bus stop hub; 238 m from bike lane; covers ~2,661 residents"
+HUB-021,JACKSON ST NE @ OLD WHEAT ST NE,bus,stop,False,0.20431196189633083,0,3019,400,3,"bus stop hub; on bike lane; covers ~3,019 residents"
+HUB-022,E PACES FERRY RD NE @ ROXBORO RD NE,bus,stop,False,2.864106205598104,0,2900,400,3,"bus stop hub; on bike lane; covers ~2,900 residents"
+HUB-023,JOSEPH E LOWERY BLVD NW @ THURMOND ST NW,bus,stop,False,336.44582818107943,0,2949,400,3,"bus stop hub; no nearby bike lane; covers ~2,949 residents"
+HUB-024,PEACHTREE RD NE @ E SHADOWLAWN AVE,bus,stop,False,177.15754007838538,0,2536,400,3,"bus stop hub; 177 m from bike lane; covers ~2,536 residents"
+HUB-025,STEPHENS ST SW @ COLEMAN ST SW,bus,stop,False,244.59279559586946,0,2531,400,3,"bus stop hub; 245 m from bike lane; covers ~2,531 residents"
+HUB-026,MIDTOWN STATION - BAY B (bike lane),bus,bike_lane,False,71.16555323940125,71,5037,400,3,"bike-lane hub; on bike lane; covers ~5,037 residents"
+HUB-027,10TH ST NW @ HEMPHILL AVE NW,bus,stop,False,17.17442588918086,0,2484,400,3,"bus stop hub; on bike lane; covers ~2,484 residents"
+HUB-028,PRYOR RD @ CLAIRE DR (bike lane),bus,bike_lane,False,54.842908771679895,55,2432,400,3,"bike-lane hub; on bike lane; covers ~2,432 residents"
+HUB-029,MCDANIEL ST @ NORTHSIDE DR,bus,stop,False,7.931238475418676,0,2799,400,3,"bus stop hub; on bike lane; covers ~2,799 residents"
+HUB-030,MEMORIAL DR SE @ MARTIN ST SE,bus,stop,False,13.647081351655189,0,2398,400,3,"bus stop hub; on bike lane; covers ~2,398 residents"
+HUB-031,PONCE DE LEON AVE NE @ JUNIPER ST NE,bus,stop,False,16.35209515446727,0,4242,400,3,"bus stop hub; on bike lane; covers ~4,242 residents"
+HUB-032,NORTH AVE NW @ STATE ST NW,bus,stop,False,89.39349438181225,0,2779,400,3,"bus stop hub; on bike lane; covers ~2,779 residents"
+HUB-033,TATNALL ST @ WALNUT ST,bus,stop,False,14.441153260776982,0,2617,400,3,"bus stop hub; on bike lane; covers ~2,617 residents"
+HUB-034,BUFORD HWY NE @ 3814,bus,stop,False,633.9550604232013,0,2229,400,3,"bus stop hub; no nearby bike lane; covers ~2,229 residents"
+HUB-035,LINDBERGH DR NE @ PIEDMONT RD NE,bus,stop,False,236.51356138852358,0,2216,400,3,"bus stop hub; 237 m from bike lane; covers ~2,216 residents"
+HUB-036,JOSEPH E LOWERY BLVD @ 577,bus,stop,False,149.22609809035296,0,2195,400,3,"bus stop hub; 149 m from bike lane; covers ~2,195 residents"
+HUB-037,WASHINGTON RD @ CARMEL DR,bus,stop,False,2629.3223326806246,0,2188,400,3,"bus stop hub; no nearby bike lane; covers ~2,188 residents"
+HUB-038,JOSEPH E BOONE BLVD NW @ GRIFFIN ST NW,bus,stop,False,20.1454929108559,0,2472,400,3,"bus stop hub; on bike lane; covers ~2,472 residents"
+HUB-039,CLIFTON RD NE @ EMORY POINT DR,bus,stop,False,10.822918377893238,0,2144,400,3,"bus stop hub; on bike lane; covers ~2,144 residents"
+HUB-040,MARTIN L KING JR DR NW @ HUNTER PL NW,bus,stop,False,9.82550021665707,0,2128,400,3,"bus stop hub; on bike lane; covers ~2,128 residents"
+HUB-041,N HIGHLAND AVE NE @ PONCE DE LEON AVE NE,bus,stop,False,258.4942573290496,0,2117,400,3,"bus stop hub; 258 m from bike lane; covers ~2,117 residents"
+HUB-042,DONALD L HOLLOWELL PKWY @ ECHO ST NW,bus,stop,False,56.398865897491035,0,2038,400,3,"bus stop hub; on bike lane; covers ~2,038 residents"
+HUB-043,N DESERT DR @ 3540,bus,stop,False,1127.6214486663885,0,2232,400,3,"bus stop hub; no nearby bike lane; covers ~2,232 residents"
+HUB-044,MARTIN L KING JR DR SW @ BROWNLEE RD SW,bus,stop,False,526.0064157856849,0,2020,400,3,"bus stop hub; no nearby bike lane; covers ~2,020 residents"
+HUB-045,ARTS CENTER WAY @ 15TH ST (ARTS CENTER STN - UPPER ENTRANCE),bus,stop,False,145.6489830915742,0,2014,400,3,"bus stop hub; 146 m from bike lane; covers ~2,014 residents"
+HUB-046,WASHINGTON RD @ W POTOMAC DR,bus,stop,False,1967.3131468092809,0,2008,400,3,"bus stop hub; no nearby bike lane; covers ~2,008 residents"
+HUB-047,CAMPBELLTON RD SW @ SANDRINGHAM DR,bus,stop,False,1317.6709403390837,0,1983,400,3,"bus stop hub; no nearby bike lane; covers ~1,983 residents"
+HUB-048,CLIFTON RD @ WOODRUFF CIR,bus,stop,False,7.728472309461408,0,1972,400,3,"bus stop hub; on bike lane; covers ~1,972 residents"
+HUB-049,MONROE DR NE @ GREENWOOD AVE NE,bus,stop,False,286.85407585501804,0,1960,400,3,"bus stop hub; 287 m from bike lane; covers ~1,960 residents"
+HUB-050,CAMPBELLTON RD SW @ 2280,bus,stop,False,522.7163112320377,0,1918,400,3,"bus stop hub; no nearby bike lane; covers ~1,918 residents"
+HUB-051,PEACHTREE RD @ VERMONT RD,bus,stop,False,592.1582185000237,0,1887,400,3,"bus stop hub; no nearby bike lane; covers ~1,887 residents"
+HUB-052,FAIRBURN RD SW @ WISTERIA LN SW,bus,stop,False,2.275122466434401,0,1874,400,3,"bus stop hub; on bike lane; covers ~1,874 residents"
+HUB-053,PEACHTREE ST NE @ 25TH ST NW,bus,stop,False,703.733429271078,0,1867,400,3,"bus stop hub; no nearby bike lane; covers ~1,867 residents"
+HUB-054,DELMAR LN NW @ DELMOOR DR NW,bus,stop,False,456.3906218254161,0,1853,400,3,"bus stop hub; no nearby bike lane; covers ~1,853 residents"
+HUB-055,HOWELL MILL RD NW @ 1775,bus,stop,False,403.5399628583231,0,2043,400,3,"bus stop hub; no nearby bike lane; covers ~2,043 residents"
+HUB-056,BRIARWOOD RD @ KEYS CROSSING,bus,stop,False,756.250351129839,0,1796,400,3,"bus stop hub; no nearby bike lane; covers ~1,796 residents"
+HUB-057,INMAN PARK-REYNOLDSTOWN STATION - BAY E,bus,stop,False,69.30657943906385,0,1794,400,3,"bus stop hub; on bike lane; covers ~1,794 residents"
+HUB-058,PONCE DE LEON AVE NE @ BONAVENTURE AVE,bus,stop,False,86.97990588102464,0,1778,400,3,"bus stop hub; on bike lane; covers ~1,778 residents"
+HUB-059,SIDNEY MARCUS BLVD @ 740,bus,stop,False,121.2963146238368,0,2714,400,3,"bus stop hub; 121 m from bike lane; covers ~2,714 residents"
+HUB-060,COMMERCE DR @ W PONCE DE LEON AVE,bus,stop,False,7.669191134290764,0,1750,400,3,"bus stop hub; on bike lane; covers ~1,750 residents"
+HUB-061,FAIRBURN RD SW @ 405,bus,stop,False,5.689319532600981,0,1734,400,3,"bus stop hub; on bike lane; covers ~1,734 residents"
+HUB-062,MARIETTA ST NW @ PEACHTREE ST,bus,stop,False,27.547978813647507,0,1689,400,3,"bus stop hub; on bike lane; covers ~1,689 residents"
+HUB-063,17TH ST NW @ MARKET ST NW (bike lane),bus,bike_lane,False,14.236029543399686,14,1805,400,3,"bike-lane hub; on bike lane; covers ~1,805 residents"
+HUB-064,DELOWE DR @ ALISON CT,bus,stop,False,643.9855844431802,0,1865,400,3,"bus stop hub; no nearby bike lane; covers ~1,865 residents"
+HUB-065,BRADY AVE @ HOWELL MILL RD,bus,stop,False,0.34807640425732606,0,1646,400,3,"bus stop hub; on bike lane; covers ~1,646 residents"
+HUB-066,WASHINGTON RD @ 3095,bus,stop,False,1633.1913016986712,0,1626,400,3,"bus stop hub; no nearby bike lane; covers ~1,626 residents"
+HUB-067,VIRGINIA AVE @ BARNETT ST,bus,stop,False,769.3220127689422,0,1625,400,3,"bus stop hub; no nearby bike lane; covers ~1,625 residents"
+HUB-068,CASCADE AVE SW @ PINEVIEW TER SW,bus,stop,False,20.602734880442384,0,1622,400,3,"bus stop hub; on bike lane; covers ~1,622 residents"
+HUB-069,PIEDMONT RD NE @ 3565,bus,stop,False,389.6406593323188,0,1618,400,3,"bus stop hub; no nearby bike lane; covers ~1,618 residents"
+HUB-070,WESTVIEW DR SW @ LAWTON ST SW,bus,stop,False,6.87368228284959,0,1756,400,3,"bus stop hub; on bike lane; covers ~1,756 residents"
+HUB-071,PEACHTREE RD NW @ PHARR RD NW (bike lane),bus,bike_lane,False,12.446548808308474,12,2134,400,3,"bike-lane hub; on bike lane; covers ~2,134 residents"
+HUB-072,MCDANIEL ST SW @ ARTHUR ST SW,bus,stop,False,630.420940518374,0,1582,400,3,"bus stop hub; no nearby bike lane; covers ~1,582 residents"
+HUB-073,PEACHTREE RD NW @ COLONIAL HOMES DR NW,bus,stop,False,187.3390859768176,0,1566,400,3,"bus stop hub; 187 m from bike lane; covers ~1,566 residents"
+HUB-074,HILL ST SE @ SYDNEY ST SE,bus,stop,False,417.8087070336949,0,1560,400,3,"bus stop hub; no nearby bike lane; covers ~1,560 residents"
+HUB-075,JOSEPH E BOONE BLVD NW @ TROY ST NW,bus,stop,False,217.98035847649714,0,1535,400,3,"bus stop hub; 218 m from bike lane; covers ~1,535 residents"
+HUB-076,MORELAND AVE @ MCLENDON AVE,bus,stop,False,9.781610139363515,0,1532,400,3,"bus stop hub; on bike lane; covers ~1,532 residents"
+HUB-077,CUSHMAN CIR SW @ WILKINS LN SW,bus,stop,False,732.3238785821741,0,1527,400,3,"bus stop hub; no nearby bike lane; covers ~1,527 residents"
+HUB-078,CAMPBELLTON RD SW @ EPWORTH ST SW,bus,stop,False,361.6703303615267,0,1522,400,3,"bus stop hub; no nearby bike lane; covers ~1,522 residents"
+HUB-079,RALPH MCGILL BLVD @ PIEDMONT AVE,bus,stop,False,13.591780091833877,0,2574,400,3,"bus stop hub; on bike lane; covers ~2,574 residents"
+HUB-080,BRIARWOOD RD @ BRIARWOOD IND CT (bike lane),bus,bike_lane,False,80.91386152726318,81,1515,400,3,"bike-lane hub; on bike lane; covers ~1,515 residents"
+HUB-081,WASHINGTON RD @ LAUREL RIDGE DR,bus,stop,False,1980.166484810014,0,2445,400,3,"bus stop hub; no nearby bike lane; covers ~2,445 residents"
+HUB-082,MEMORIAL DR SE @ BEREAN AVE SE,bus,stop,False,7.924140581280656,0,1505,400,3,"bus stop hub; on bike lane; covers ~1,505 residents"
+HUB-083,PLASTER RD @ NEW HAVEN DR,bus,stop,False,286.2780914247115,0,1495,400,3,"bus stop hub; 286 m from bike lane; covers ~1,495 residents"
+HUB-084,WYLAND DR SW @ LYNFORD DR SW,bus,stop,False,107.17954643963505,0,1483,400,3,"bus stop hub; 107 m from bike lane; covers ~1,483 residents"
+HUB-085,IVAN ALLEN JR BLVD NW @ MARIETTA ST,bus,stop,False,7.249267479966328,0,1469,400,3,"bus stop hub; on bike lane; covers ~1,469 residents"
+HUB-086,I-85 ACCESS RD SOUTH (N.E. EXPY) @ 2628,bus,stop,False,1052.64979522541,0,1463,400,3,"bus stop hub; no nearby bike lane; covers ~1,463 residents"
+HUB-087,KING MEMORIAL STATION,bus,stop,False,46.35791043010651,0,1459,400,3,"bus stop hub; on bike lane; covers ~1,459 residents"
+HUB-088,PETERS ST SW @ FAIR ST SW,bus,stop,False,5.270760737546019,0,2041,400,3,"bus stop hub; on bike lane; covers ~2,041 residents"
+HUB-089,MCDONOUGH BLVD SE @ HENRY THOMAS DR SE,bus,stop,False,894.9068434909419,0,1452,400,3,"bus stop hub; no nearby bike lane; covers ~1,452 residents"
+HUB-090,CONTINENTAL COLONY PKWY SW @ 3060,bus,stop,False,2352.825325860891,0,1451,400,3,"bus stop hub; no nearby bike lane; covers ~1,451 residents"
+HUB-091,CONTINENTAL COLONY PKWY SW @ GREENBRIAR PKWY SW,bus,stop,False,2959.5212536004847,0,1451,400,3,"bus stop hub; no nearby bike lane; covers ~1,451 residents"
+HUB-092,BILL KENNEDY WAY SE @ MEMORIAL DR,bus,stop,False,0.9681975761530525,0,1446,400,3,"bus stop hub; on bike lane; covers ~1,446 residents"
+HUB-093,GREENBRIAR PKWY SW @ 3480,bus,stop,False,2030.666524281508,0,1442,400,3,"bus stop hub; no nearby bike lane; covers ~1,442 residents"
+HUB-094,CLEVELAND AVE SW @ THIRD AVE,bus,stop,False,7.314224575431087,0,1432,400,3,"bus stop hub; on bike lane; covers ~1,432 residents"
+HUB-095,EDGEWOOD-CANDLER PARK STATION,rail,stop,True,7.9668566774935705,0,1408,400,3,"rail station hub; on bike lane; covers ~1,408 residents"
+HUB-096,UNIVERSITY AVE @ PRYOR RD (bike lane),bus,bike_lane,False,42.57469241622495,40,1391,400,3,"bike-lane hub; on bike lane; covers ~1,391 residents"
+HUB-097,CANDLER RD @ CANDLER PKWY,bus,stop,False,437.54022861048446,0,1389,400,3,"bus stop hub; no nearby bike lane; covers ~1,389 residents"
+HUB-098,FLAT SHOALS RD SE @ KEYSTONE DR,bus,stop,False,1183.9077862934373,0,1389,400,3,"bus stop hub; no nearby bike lane; covers ~1,389 residents"
+HUB-099,BUCKHEAD STATION,rail,stop,True,23.853105417617087,0,1654,400,3,"rail station hub; on bike lane; covers ~1,654 residents"
+HUB-100,HOLLYWOOD RD NW @ BROOKS AVE NW,bus,stop,False,813.7048032550506,0,1376,400,3,"bus stop hub; no nearby bike lane; covers ~1,376 residents"
+HUB-101,HIGHTOWER RD NW @ SAINT JAMES AVE NW,bus,stop,False,995.1252733371916,0,1376,400,3,"bus stop hub; no nearby bike lane; covers ~1,376 residents"
+HUB-102,DONALD L HOLLOWELL PKWY @ GARY RD NW,bus,stop,False,1237.1092808323308,0,1376,400,3,"bus stop hub; no nearby bike lane; covers ~1,376 residents"
+HUB-103,HAMILTON E HOLMES DR NW @ WASHINGTON,bus,stop,False,1096.9900455953439,0,1357,400,3,"bus stop hub; no nearby bike lane; covers ~1,357 residents"
+HUB-104,CENTURY BLVD NE @ CLAIRMONT RD NE,bus,stop,False,272.98290492741717,0,1751,400,3,"bus stop hub; 273 m from bike lane; covers ~1,751 residents"
+HUB-105,PEYTON PL SW @ MARTIN L KING JR DR,bus,stop,False,192.5845123648853,0,1341,400,3,"bus stop hub; 193 m from bike lane; covers ~1,341 residents"
+HUB-106,2ND AVE @ BEATY PL,bus,stop,False,302.41594133928726,0,1336,400,3,"bus stop hub; no nearby bike lane; covers ~1,336 residents"
+HUB-107,METROPOLITAN PKWY SW @ STEVE DR SW,bus,stop,False,612.3106635637713,0,1330,400,3,"bus stop hub; no nearby bike lane; covers ~1,330 residents"
+HUB-108,BUFORD HWY NE @ 3160,bus,stop,False,133.54337378611982,0,1330,400,3,"bus stop hub; 134 m from bike lane; covers ~1,330 residents"
+HUB-109,BRIARWOOD RD NE @ LIMEHURST DR,bus,stop,False,1030.5391788801012,0,1329,400,3,"bus stop hub; no nearby bike lane; covers ~1,329 residents"
+HUB-110,HIGHTOWER RD @ HOLLYWOOD RD,bus,stop,False,172.0710738915507,0,1323,400,3,"bus stop hub; 172 m from bike lane; covers ~1,323 residents"
+HUB-111,WHITES MILL RD @ LLOYD RD,bus,stop,False,1916.2780465848605,0,1315,400,3,"bus stop hub; no nearby bike lane; covers ~1,315 residents"
+HUB-112,BAKERS FERRY RD SW @ WILSON MILL RD SW,bus,stop,False,915.1665081847742,0,1313,400,3,"bus stop hub; no nearby bike lane; covers ~1,313 residents"
+HUB-113,MARTIN L KING JR DR SW @ FAIRBURN RD NW,bus,stop,False,98.95190096188509,0,1313,400,3,"bus stop hub; on bike lane; covers ~1,313 residents"
+HUB-114,MORELAND AVE SE @ KIRKWOOD AVE SE,bus,stop,False,176.42401576184764,0,1441,400,3,"bus stop hub; 176 m from bike lane; covers ~1,441 residents"
+HUB-115,MONROE DR NE @ PARK DR NE,bus,stop,False,281.20209441526845,0,1288,400,3,"bus stop hub; 281 m from bike lane; covers ~1,288 residents"
+HUB-116,CASCADE AVE SW @ 1113,bus,stop,False,6.326871437985841,0,1276,400,3,"bus stop hub; on bike lane; covers ~1,276 residents"
+HUB-117,PEACHTREE RD NW @ BRIGHTON RD NE,bus,stop,False,331.62870048084665,0,1491,400,3,"bus stop hub; no nearby bike lane; covers ~1,491 residents"
+HUB-118,N CLIFF VALLEY WAY @ ARBOR CLUB CT NE,bus,stop,False,319.97172219826336,0,1261,400,3,"bus stop hub; no nearby bike lane; covers ~1,261 residents"
+HUB-119,10TH ST NE @ ARGONNE AVE NE,bus,stop,False,4.361885700011058,0,2778,400,3,"bus stop hub; on bike lane; covers ~2,778 residents"
+HUB-120,COLLIER DR @ LINKWOOD RD,bus,stop,False,6.664933132352125,0,1257,400,3,"bus stop hub; on bike lane; covers ~1,257 residents"
+HUB-121,PEACHTREE RD NE @ HERMANCE DR NE,bus,stop,False,191.74904999650957,0,1253,400,3,"bus stop hub; 192 m from bike lane; covers ~1,253 residents"
+HUB-122,JOSEPH E BOONE BLVD NW @ NEW JERSEY AVE NW,bus,stop,False,393.3678362252539,0,1252,400,3,"bus stop hub; no nearby bike lane; covers ~1,252 residents"
+HUB-123,PRYOR RD @ AMAL DR,bus,stop,False,5.092184649110249,0,2003,400,3,"bus stop hub; on bike lane; covers ~2,003 residents"
+HUB-124,JONESBORO RD SE @ MCDONOUGH BLVD SE,bus,stop,False,6.215239933491713,0,1248,400,3,"bus stop hub; on bike lane; covers ~1,248 residents"
+HUB-125,CONVOCATION CENTER,bus,stop,False,14.005815290964561,0,1472,400,3,"bus stop hub; on bike lane; covers ~1,472 residents"
+HUB-126,FLAT SHOALS RD @ SHAWN WAYNE CT,bus,stop,False,1728.2975294491446,0,1352,400,3,"bus stop hub; no nearby bike lane; covers ~1,352 residents"
+HUB-127,WASHINGTON RD @ VICTORIA DR,bus,stop,False,1947.4920325911432,0,2164,400,3,"bus stop hub; no nearby bike lane; covers ~2,164 residents"
+HUB-128,JOHN LEWIS FREEDOM PKWY NE @ 441,bus,stop,False,7.967892092661988,0,1452,400,3,"bus stop hub; on bike lane; covers ~1,452 residents"
+HUB-129,WESTWOOD AVE SW @ WILLARD AVE SW,bus,stop,False,251.96301564338532,0,1223,400,3,"bus stop hub; 252 m from bike lane; covers ~1,223 residents"
+HUB-130,BOULDER PARK DR SW @ WILSON MILL RD SW,bus,stop,False,887.2586089303591,0,1219,400,3,"bus stop hub; no nearby bike lane; covers ~1,219 residents"
+HUB-131,N DRUID HILLS RD NE @ WRIGHT AVE,bus,stop,False,224.51285897446752,0,1213,400,3,"bus stop hub; 225 m from bike lane; covers ~1,213 residents"
+HUB-132,STANTON RD @ SWEETBRIAR CIR,bus,stop,False,1065.1441780902105,0,1204,400,3,"bus stop hub; no nearby bike lane; covers ~1,204 residents"
+HUB-133,HARLAN RD SW @ FIELDING LN SW,bus,stop,False,640.4650247363579,0,1199,400,3,"bus stop hub; no nearby bike lane; covers ~1,199 residents"
+HUB-134,2ND AVE @ LILAC LN,bus,stop,False,961.859301890827,0,1190,400,3,"bus stop hub; no nearby bike lane; covers ~1,190 residents"
+HUB-135,MEMORIAL DR @ PALATKA ST SE,bus,stop,False,7.9959263454330785,0,1182,400,3,"bus stop hub; on bike lane; covers ~1,182 residents"
+HUB-136,MARTIN L KING JR DR NW @ CHAPPELL RD (bike lane),bus,bike_lane,False,14.340523312129163,14,1180,400,3,"bike-lane hub; on bike lane; covers ~1,180 residents"
+HUB-137,BUFORD HWY NE @ N DRUID HILLS RD,bus,stop,False,136.2310379840803,0,1178,400,3,"bus stop hub; 136 m from bike lane; covers ~1,178 residents"
+HUB-138,N CAMP CREEK PKWY SW @ NARRON DR SW,bus,stop,False,897.4833751846032,0,1177,400,3,"bus stop hub; no nearby bike lane; covers ~1,177 residents"
+HUB-139,PEACHTREE RD NE @ OSBORNE RD NE,bus,stop,False,515.5890301798084,0,1166,400,3,"bus stop hub; no nearby bike lane; covers ~1,166 residents"
+HUB-140,JOSEPH E BOONE BLVD @ SEWANEE AVE,bus,stop,False,517.6508130484026,0,1163,400,3,"bus stop hub; no nearby bike lane; covers ~1,163 residents"
+HUB-141,LINDBERGH DR NE @ MELANTE DR NE,bus,stop,False,438.31047324664496,0,1161,400,3,"bus stop hub; no nearby bike lane; covers ~1,161 residents"
+HUB-142,BOULEVARD SE @ ROSALIA ST,bus,stop,False,4.262169734493849,0,1159,400,3,"bus stop hub; on bike lane; covers ~1,159 residents"
+HUB-143,WEST END STATION,rail,stop,True,42.089844305422375,0,1626,400,3,"rail station hub; on bike lane; covers ~1,626 residents"
+HUB-144,FORREST PARK RD SE @ THOMASVILLE DR S,bus,stop,False,4.3151970810431886,0,1141,400,3,"bus stop hub; on bike lane; covers ~1,141 residents"
+HUB-145,MCDONOUGH BLVD SE @ PARK RD SE,bus,stop,False,554.918427010291,0,1141,400,3,"bus stop hub; no nearby bike lane; covers ~1,141 residents"
+HUB-146,FAIRBURN RD SW @ 2405,bus,stop,False,2376.4713871458375,0,1137,400,3,"bus stop hub; no nearby bike lane; covers ~1,137 residents"
+HUB-147,MITCHELL ST @ MANGUM ST,bus,stop,False,2.4068302374613597,0,1220,400,3,"bus stop hub; on bike lane; covers ~1,220 residents"
+HUB-148,GLENWOOD AVE SE @ BILL KENNEDY WAY SE,bus,stop,False,5.507899709431458,0,1319,400,3,"bus stop hub; on bike lane; covers ~1,319 residents"
+HUB-149,WASHINGTON RD @ CHARLES DR,bus,stop,False,1468.2886784154953,0,1126,400,3,"bus stop hub; no nearby bike lane; covers ~1,126 residents"
+HUB-150,ORMOND STREET,bus,stop,False,467.9095498367867,0,1124,400,3,"bus stop hub; no nearby bike lane; covers ~1,124 residents"
+HUB-151,WESTMONT RD SW @ 1310,bus,stop,False,242.88273073678968,0,1123,400,3,"bus stop hub; 243 m from bike lane; covers ~1,123 residents"
+HUB-152,CAMPBELLTON RD SW @ ALMA ST SW,bus,stop,False,206.25522295263485,0,1120,400,3,"bus stop hub; 206 m from bike lane; covers ~1,120 residents"
+HUB-153,N DRUID HILLS RD NE @ SYLVAN CIR NE (N),bus,stop,False,845.9414454857097,0,1210,400,3,"bus stop hub; no nearby bike lane; covers ~1,210 residents"
+HUB-154,LANGSTON DR SW @ PERKERSON RD SW,bus,stop,False,707.1064784742753,0,1117,400,3,"bus stop hub; no nearby bike lane; covers ~1,117 residents"
+HUB-155,N HIGHLAND AVE NE @ MCLYNN AVE NE,bus,stop,False,1128.207396739775,0,1113,400,3,"bus stop hub; no nearby bike lane; covers ~1,113 residents"
+HUB-156,PIEDMONT RD NE @ PHARR RD NE,bus,stop,False,8.284940830815184,0,1112,400,3,"bus stop hub; on bike lane; covers ~1,112 residents"
+HUB-157,HILL ST SE @ ORMOND ST SE,bus,stop,False,457.11264243507605,0,1108,400,3,"bus stop hub; no nearby bike lane; covers ~1,108 residents"
+HUB-158,COLLIER DR NW @ HARWELL RD NW,bus,stop,False,8.318237313479786,0,1103,400,3,"bus stop hub; on bike lane; covers ~1,103 residents"
+HUB-159,DONNELLY AVE SW @ ALLEGHENY ST SW,bus,stop,False,93.93523581660291,0,1102,400,3,"bus stop hub; on bike lane; covers ~1,102 residents"
+HUB-160,CLEVELAND AVE SW @ 757,bus,stop,False,512.5490956156658,0,1204,400,3,"bus stop hub; no nearby bike lane; covers ~1,204 residents"
+HUB-161,LENOX STATION - BAY B (bike lane),bus,bike_lane,False,45.24291753655651,45,1571,400,3,"bike-lane hub; on bike lane; covers ~1,571 residents"
+HUB-162,CENTRA VILLA DR SW @ CAMPBELLTON RD SW,bus,stop,False,219.384060420445,0,1162,400,3,"bus stop hub; 219 m from bike lane; covers ~1,162 residents"
+HUB-163,KINGSTON RD NW @ SKIPPER DR NW,bus,stop,False,1238.7725926351702,0,1094,400,3,"bus stop hub; no nearby bike lane; covers ~1,094 residents"
+HUB-164,RALPH D ABERNATHY BLVD @ COOPER ST,bus,stop,False,2.7777437886969185,0,1474,400,3,"bus stop hub; on bike lane; covers ~1,474 residents"
+HUB-165,CASCADE RD SW @ POLLARD DR SW,bus,stop,False,4.988149165610901,0,1086,400,3,"bus stop hub; on bike lane; covers ~1,086 residents"
+HUB-166,BEECHER RD SW @ BENJAMIN E MAYS DR SW,bus,stop,False,42.171613570441195,0,1086,400,3,"bus stop hub; on bike lane; covers ~1,086 residents"
+HUB-167,COMMERCE DR @ SYCAMORE PL,bus,stop,False,117.92439011772927,0,1084,400,3,"bus stop hub; 118 m from bike lane; covers ~1,084 residents"
+HUB-168,DEFOORS FERRY RD NW @ COLLIER HILLS WAY,bus,stop,False,165.00982920084863,0,1084,400,3,"bus stop hub; 165 m from bike lane; covers ~1,084 residents"
+HUB-169,PIEDMONT RD @ 2135,bus,stop,False,291.9815984076537,0,1074,400,3,"bus stop hub; 292 m from bike lane; covers ~1,074 residents"
+HUB-170,CHURCH ST @ LUCERNE ST,bus,stop,False,2.0635904761199213,0,1071,400,3,"bus stop hub; on bike lane; covers ~1,071 residents"
+HUB-171,WASHINGTON RD @ ABBEY RD,bus,stop,False,1100.8794070580195,0,1067,400,3,"bus stop hub; no nearby bike lane; covers ~1,067 residents"
+HUB-172,GLENWOOD AVE @ 1925,bus,stop,False,318.26722098948375,0,1051,400,3,"bus stop hub; no nearby bike lane; covers ~1,051 residents"
+HUB-173,I-85 ACCESS RD SOUTH (N.E. EXPY) @ ASHLEY OAKS CT,bus,stop,False,1561.2954397625401,0,1049,400,3,"bus stop hub; no nearby bike lane; covers ~1,049 residents"
+HUB-174,BUFORD HWY NE @ RIVERS EDGE DR NE (bike lane),bus,bike_lane,False,77.05968839082331,77,1045,400,3,"bike-lane hub; on bike lane; covers ~1,045 residents"
+HUB-175,HAPEVILLE RD SW @ WATERS RD,bus,stop,False,414.77818522055503,0,1043,400,3,"bus stop hub; no nearby bike lane; covers ~1,043 residents"
+HUB-176,COCA COLA PL SE @ JESSE HILL JR DR SE,bus,stop,False,78.99126752962533,0,2576,400,3,"bus stop hub; on bike lane; covers ~2,576 residents"
+HUB-177,RALPH MCGILL BLVD NE @ GLEN IRIS DR NE,bus,stop,False,276.64387504742206,0,2510,400,3,"bus stop hub; 277 m from bike lane; covers ~2,510 residents"
+HUB-178,E LAKE DR @ 3RD AVE,bus,stop,False,30.400791475846223,0,1038,400,3,"bus stop hub; on bike lane; covers ~1,038 residents"
+HUB-179,METROPOLITAN PKWY SW @ PEGG RD SW,bus,stop,False,836.5598838800245,0,1037,400,3,"bus stop hub; no nearby bike lane; covers ~1,037 residents"
+HUB-180,CLAIREMONT AVE @ GARDEN LN,bus,stop,False,322.2998149865236,0,1036,400,3,"bus stop hub; no nearby bike lane; covers ~1,036 residents"
+HUB-181,LANGHORN ST SW @ I-20,bus,stop,False,1.5894279122371524,0,1033,400,3,"bus stop hub; on bike lane; covers ~1,033 residents"
+HUB-182,PEACHTREE RD NW @ LAKEVIEW AVE NE,bus,stop,False,397.3669376720044,0,1033,400,3,"bus stop hub; no nearby bike lane; covers ~1,033 residents"
+HUB-183,CAMPBELLTON RD SW @ WILLOWBROOK DR SW,bus,stop,False,405.0361404089075,0,1033,400,3,"bus stop hub; no nearby bike lane; covers ~1,033 residents"
+HUB-184,CARNEGIE WAY @ TED TURNER DR,bus,stop,False,157.3308982643961,0,1522,400,3,"bus stop hub; 157 m from bike lane; covers ~1,522 residents"
+HUB-185,MCDANIEL ST SW @ UNIVERSITY AVE SW,bus,stop,False,2.4925116557980393,0,1231,400,3,"bus stop hub; on bike lane; covers ~1,231 residents"
+HUB-186,CALHOUN AVE @ NORMAN BERRY DR (bike lane),bus,bike_lane,False,27.406458256079954,27,1012,400,3,"bike-lane hub; on bike lane; covers ~1,012 residents"
+HUB-187,HILL ST SE @ ENGLEWOOD AVE SE,bus,stop,False,231.98603776433904,0,1107,400,3,"bus stop hub; 232 m from bike lane; covers ~1,107 residents"
+HUB-188,SYLVAN RD @ POPLAR ST,bus,stop,False,673.2184274339695,0,1011,400,3,"bus stop hub; no nearby bike lane; covers ~1,011 residents"
+HUB-189,MONROE DR NE @ DUTCH VALLEY RD NE,bus,stop,False,245.70754376636225,0,1010,400,3,"bus stop hub; 246 m from bike lane; covers ~1,010 residents"
+HUB-190,BEECHER RD SW @ BEECHER CIR SW,bus,stop,False,584.4116185539413,0,1009,400,3,"bus stop hub; no nearby bike lane; covers ~1,009 residents"
+HUB-191,PIEDMONT AVE NE @ MORNINGSIDE DR NE,bus,stop,False,342.8985787713357,0,1008,400,3,"bus stop hub; no nearby bike lane; covers ~1,008 residents"
+HUB-192,PEACHTREE ST NE @ W PEACHTREE ST NW,bus,stop,False,15.706334864011607,0,1190,400,3,"bus stop hub; on bike lane; covers ~1,190 residents"
+HUB-193,BROWNTOWN RD NW @ 2783,bus,stop,False,285.1024418608616,0,1003,400,3,"bus stop hub; 285 m from bike lane; covers ~1,003 residents"
+HUB-194,AJAX DR NW @ ABNER TER NW,bus,stop,False,418.9092383705578,0,1003,400,3,"bus stop hub; no nearby bike lane; covers ~1,003 residents"
+HUB-195,10TH ST NW @ GREENFIELD ST NW (bike lane),bus,bike_lane,False,92.46933321816333,92,3528,400,3,"bike-lane hub; on bike lane; covers ~3,528 residents"
+HUB-196,N ARCADIA AVE @ E PONCE DE LEON AVE,bus,stop,False,135.99778649063936,0,996,400,3,bus stop hub; 136 m from bike lane; covers ~996 residents
+HUB-197,E ROCK SPRINGS RD @ BEECH VALLEY WY,bus,stop,False,456.3680370240465,0,995,400,3,bus stop hub; no nearby bike lane; covers ~995 residents
+HUB-198,MCDONOUGH BLVD SE @ GAULT ST SE,bus,stop,False,2.504960351019973,0,990,400,3,bus stop hub; on bike lane; covers ~990 residents
+HUB-199,DONALD L HOLLOWELL PKWY @ PEYTON AVE NW,bus,stop,False,1406.1105092397077,0,1376,400,3,"bus stop hub; no nearby bike lane; covers ~1,376 residents"
+HUB-200,STONE HOGAN CONNECTOR SW @ N CAMP CREEK PKWY,bus,stop,False,1746.2769109841297,0,977,400,3,bus stop hub; no nearby bike lane; covers ~977 residents
+HUB-201,WHITES MILL RD @ TREGONEY DR,bus,stop,False,1864.8604648119697,0,1285,400,3,"bus stop hub; no nearby bike lane; covers ~1,285 residents"
+HUB-202,DONALD L HOLLOWELL PKWY @ FINLEY AVE,bus,stop,False,13.054319569631996,0,973,400,3,bus stop hub; on bike lane; covers ~973 residents
+HUB-203,MT ZION RD @ BROWNS MILL RD,bus,stop,False,866.5206456205294,0,971,400,3,bus stop hub; no nearby bike lane; covers ~971 residents
+HUB-204,CONNALLY DR @ CONNALLY PL,bus,stop,False,356.10453354148757,0,970,400,3,bus stop hub; no nearby bike lane; covers ~970 residents
+HUB-205,UNITED AVE @ CHARLES BANK AVE,bus,stop,False,3.887666358879036,0,969,400,3,bus stop hub; on bike lane; covers ~969 residents
+HUB-206,METROPOLITAN PK @ FAIR DR (bike lane),bus,bike_lane,False,18.015648867162685,18,968,400,3,bike-lane hub; on bike lane; covers ~968 residents
+HUB-207,N DRUID HILLS RD @ KITTREDGE PARK RD,bus,stop,False,170.0590836655686,0,967,400,3,bus stop hub; 170 m from bike lane; covers ~967 residents
+HUB-208,CLIFTON RD NE @ BRIARCLIFF RD NE,bus,stop,False,249.18406789240748,0,965,400,3,bus stop hub; 249 m from bike lane; covers ~965 residents
+HUB-209,HAMILTON BLVD @ 3400,bus,stop,False,774.9675171300879,0,965,400,3,bus stop hub; no nearby bike lane; covers ~965 residents
+HUB-210,CAMERON M ALEXANDER BLVD @ NORTHSIDE DR,bus,stop,False,164.67823368769456,0,1140,400,3,"bus stop hub; 165 m from bike lane; covers ~1,140 residents"
+HUB-211,PRYOR ST SW @ GARNETT ST SW,bus,stop,False,8.388516671231288,0,1047,400,3,"bus stop hub; on bike lane; covers ~1,047 residents"
+HUB-212,PEACHTREE RD NW @ PEACHTREE HILLS AVE,bus,stop,False,181.57415135908775,0,1304,400,3,"bus stop hub; 182 m from bike lane; covers ~1,304 residents"
+HUB-213,MERRILL AVE SW @ OAKLAND DR SW,bus,stop,False,218.576757280528,0,1188,400,3,"bus stop hub; 219 m from bike lane; covers ~1,188 residents"
+HUB-214,MORELAND AVE SE @ GLENWOOD AVE (bike lane),bus,bike_lane,False,38.15526307350401,38,955,400,3,bike-lane hub; on bike lane; covers ~955 residents
+HUB-215,HAMILTON E HOLMES STATION,rail,stop,True,592.086514511451,0,1052,400,3,"rail station hub; no nearby bike lane; covers ~1,052 residents"
+HUB-216,KING ARNOLD ST @ CENTRAL PARK DR,bus,stop,False,135.55587394800202,0,942,400,3,bus stop hub; 136 m from bike lane; covers ~942 residents
+HUB-217,HOWELL MILL RD NW @ COLLIER RD NW,bus,stop,False,135.43870373348167,0,942,400,3,bus stop hub; 135 m from bike lane; covers ~942 residents
+HUB-218,VENETIAN DR SW @ CENTRA VILLA DR SW,bus,stop,False,5.243639184138215,0,998,400,3,bus stop hub; on bike lane; covers ~998 residents
+HUB-219,LAKEWOOD-FT MCPHERSON STATION,rail,stop,True,37.76367817000395,0,932,400,3,rail station hub; on bike lane; covers ~932 residents
+HUB-220,HOLLYWOOD RD NW @ ARNO DR NW,bus,stop,False,356.5851128967168,0,931,400,3,bus stop hub; no nearby bike lane; covers ~931 residents
+HUB-221,PEACHTREE RD NE @ REDDING RD NE,bus,stop,False,153.64814194466322,0,928,400,3,bus stop hub; 154 m from bike lane; covers ~928 residents
+HUB-222,WESTWOOD AVE SW @ S GORDON ST SW,bus,stop,False,8.862267880515157,0,928,400,3,bus stop hub; on bike lane; covers ~928 residents
+HUB-223,N DRUID HILLS RD NE @ DRUID OAKS DR,bus,stop,False,1328.331023299966,0,923,400,3,bus stop hub; no nearby bike lane; covers ~923 residents
+HUB-224,EVA DAVIS WAY @ HILLSIDE VILLAGE DR,bus,stop,False,656.0156928269945,0,922,400,3,bus stop hub; no nearby bike lane; covers ~922 residents
+HUB-225,COLLIER DR NW @ COLLIER RIDGE DR NW,bus,stop,False,8.648447692161612,0,920,400,3,bus stop hub; on bike lane; covers ~920 residents
+HUB-226,PIEDMONT AVE @ CHESHIRE BRIDGE RD,bus,stop,False,335.61740300553157,0,916,400,3,bus stop hub; no nearby bike lane; covers ~916 residents
+HUB-227,S CANDLER ST @ KIRK RD,bus,stop,False,159.5165245070419,0,913,400,3,bus stop hub; 160 m from bike lane; covers ~913 residents
+HUB-228,OGLETHORPE AVE SW @ LAWTON ST SW,bus,stop,False,11.012067154516718,0,1437,400,3,"bus stop hub; on bike lane; covers ~1,437 residents"
+HUB-229,2ND AVE SE @ 90,bus,stop,False,224.52682253968047,0,897,400,3,bus stop hub; 225 m from bike lane; covers ~897 residents
+HUB-230,FAIRBURN RD SW @ MAYS XING SW,bus,stop,False,6.298572548716147,0,894,400,3,bus stop hub; on bike lane; covers ~894 residents
+HUB-231,LINDBERGH CENTER STATION - BAY C,bus,stop,False,239.28943682064028,0,2087,400,3,"bus stop hub; 239 m from bike lane; covers ~2,087 residents"
+HUB-232,W LAKE AVE NW @ NEKOMA ST NW,bus,stop,False,333.6980976433605,0,887,400,3,bus stop hub; no nearby bike lane; covers ~887 residents
+HUB-233,FLAT SHOALS RD SE @ HILLBURN DR SE,bus,stop,False,627.2852359592997,0,884,400,3,bus stop hub; no nearby bike lane; covers ~884 residents
+HUB-234,BUFORD HWY NE @ 4416,bus,stop,False,222.46554660684126,0,883,400,3,bus stop hub; 222 m from bike lane; covers ~883 residents
+HUB-235,N DECATUR RD NE @ S OXFORD RD NE,bus,stop,False,13.343087126534607,0,1035,400,3,"bus stop hub; on bike lane; covers ~1,035 residents"
+HUB-236,BUFORD HWY NE @ OAK SHADOW CT NE,bus,stop,False,541.9902781302205,0,879,400,3,bus stop hub; no nearby bike lane; covers ~879 residents
+HUB-237,BROWNS MILL RD SE @ CLEVELAND AVE SE (bike lane),bus,bike_lane,False,38.89901864201841,38,879,400,3,bike-lane hub; on bike lane; covers ~879 residents
+HUB-238,RALPH D ABERNATHY BLVD @ W ONTARIO AVE SW,bus,stop,False,9.485345838239306,0,876,400,3,bus stop hub; on bike lane; covers ~876 residents
+HUB-239,JOHNSON FERRY RD @ KESWICK DR,bus,stop,False,286.34878295553597,0,874,400,3,bus stop hub; 286 m from bike lane; covers ~874 residents
+HUB-240,SYLVAN RD SW @ ASTOR AVE SW,bus,stop,False,5.882990433576768,0,871,400,3,bus stop hub; on bike lane; covers ~871 residents
+HUB-241,MORELAND AVE SE @ DELAWARE AVE SE,bus,stop,False,274.0675484903207,0,867,400,3,bus stop hub; 274 m from bike lane; covers ~867 residents
+HUB-242,RANDALL ST @ HOLCOMB AVE,bus,stop,False,675.1482464503121,0,1012,400,3,"bus stop hub; no nearby bike lane; covers ~1,012 residents"
+HUB-243,I-85 ACCESS RD @ CENTURY BLVD NE,bus,stop,False,770.5845264289333,0,867,400,3,bus stop hub; no nearby bike lane; covers ~867 residents
+HUB-244,BUFORD HWY NE @ 3557,bus,stop,False,608.3810501266462,0,2671,400,3,"bus stop hub; no nearby bike lane; covers ~2,671 residents"
+HUB-245,BRIARCLIFF RD NE @ CLAIRMONT RD NE,bus,stop,False,510.1916429896561,0,859,400,3,bus stop hub; no nearby bike lane; covers ~859 residents
+HUB-246,DELMAR LN NW @ 2971,bus,stop,False,106.22047702425283,0,1513,400,3,"bus stop hub; 106 m from bike lane; covers ~1,513 residents"
+HUB-247,CLAIRMONT RD @ POWELL LN,bus,stop,False,547.9381685360424,0,856,400,3,bus stop hub; no nearby bike lane; covers ~856 residents
+HUB-248,CLAIRMONT RD @ STARVINE WAY (bike lane),bus,bike_lane,False,55.582191299871155,56,856,400,3,bike-lane hub; on bike lane; covers ~856 residents
+HUB-249,SPRINGDALE RD SW @ PEGG RD SW,bus,stop,False,1047.2286396213126,0,1014,400,3,"bus stop hub; no nearby bike lane; covers ~1,014 residents"
+HUB-250,METROPOLITAN PKWY SW @ ARTHUR ST SW,bus,stop,False,604.2469176938545,0,1106,400,3,"bus stop hub; no nearby bike lane; covers ~1,106 residents"
+HUB-251,MAYNARD TERRACE @ MEMORIAL DR,bus,stop,False,72.78890938441802,0,849,400,3,bus stop hub; on bike lane; covers ~849 residents
+HUB-252,CANDLER ST @ CANDLER DR,bus,stop,False,815.1034209945693,0,846,400,3,bus stop hub; no nearby bike lane; covers ~846 residents
+HUB-253,FLAT SHOALS RD @ WILLIAMSBURG WAY,bus,stop,False,1663.8493792368463,0,842,400,3,bus stop hub; no nearby bike lane; covers ~842 residents
+HUB-254,MARTIN L KING JR DR SW @ BOLTON RD NW,bus,stop,False,434.9233942317074,0,838,400,3,bus stop hub; no nearby bike lane; covers ~838 residents
+HUB-255,HAMILTON E HOLMES DR NW @ RYNE ST NW,bus,stop,False,445.7643653584719,0,1185,400,3,"bus stop hub; no nearby bike lane; covers ~1,185 residents"
+HUB-256,I-85 ACCESS RD SOUTH (N.E. EXPY) @ SHALLOWFORD RD NE,bus,stop,False,789.3903322752243,0,837,400,3,bus stop hub; no nearby bike lane; covers ~837 residents
+HUB-257,CANDLER RD @ NORTHVIEW AVE,bus,stop,False,521.2900040067623,0,834,400,3,bus stop hub; no nearby bike lane; covers ~834 residents
+HUB-258,STANTON RD @ 1847,bus,stop,False,962.3612907651283,0,901,400,3,bus stop hub; no nearby bike lane; covers ~901 residents
+HUB-259,UNITED AVE SE @ UNDERWOOD AVE,bus,stop,False,4.645355474163423,0,827,400,3,bus stop hub; on bike lane; covers ~827 residents
+HUB-260,I-85 ACCESS RD @ CLIFF VALLEY WAY,bus,stop,False,369.713668371942,0,919,400,3,bus stop hub; no nearby bike lane; covers ~919 residents
+HUB-261,JOSEPH E BOONE BLVD @ DIXIE HILLS CIR NW,bus,stop,False,688.84248685004,0,910,400,3,bus stop hub; no nearby bike lane; covers ~910 residents
+HUB-262,HEADLAND DR @ BROAD AVE (bike lane),bus,bike_lane,False,22.152479807533123,22,820,400,3,bike-lane hub; on bike lane; covers ~820 residents
+HUB-263,ISA DR SE @ KIPLING ST SE,bus,stop,False,808.5797028382304,0,814,400,3,bus stop hub; no nearby bike lane; covers ~814 residents
+HUB-264,BROWNS MILL RD @ OAK DR SE,bus,stop,False,1168.9364963644873,0,812,400,3,bus stop hub; no nearby bike lane; covers ~812 residents
+HUB-265,DEFOOR AVE NW @ CLAREMONT ST NW,bus,stop,False,4.657652241757316,0,811,400,3,bus stop hub; on bike lane; covers ~811 residents
+HUB-266,BOLTON RD NW @ MOORES MILL RD (bike lane),bus,bike_lane,False,89.19024565451006,89,810,400,3,bike-lane hub; on bike lane; covers ~810 residents
+HUB-267,BOULDERCREST DR SE @ FLAT SHOALS RD SE,bus,stop,False,4.959145974292277,0,807,400,3,bus stop hub; on bike lane; covers ~807 residents
+HUB-268,BRIARCLIFF RD NE @ MAYFAIR DR NE,bus,stop,False,10.312191257250932,0,803,400,3,bus stop hub; on bike lane; covers ~803 residents
+HUB-269,CLAIRMONT RD @ BUTLER LN,bus,stop,False,449.94744732738286,0,802,400,3,bus stop hub; no nearby bike lane; covers ~802 residents
+HUB-270,EAST POINT STATION - BAY C (bike lane),bus,bike_lane,False,39.31584638398228,39,801,400,3,bike-lane hub; on bike lane; covers ~801 residents
+HUB-271,JOSEPH E LOWERY BLVD SW @ WESTVIEW DR SW,bus,stop,False,325.6782986448417,0,2881,400,3,"bus stop hub; no nearby bike lane; covers ~2,881 residents"
+HUB-272,MORELAND AVE @ CAROLINE ST (bike lane),bus,bike_lane,False,84.6355304480944,42,1438,400,3,"bike-lane hub; on bike lane; covers ~1,438 residents"
+HUB-273,ROSWELL RD NE @ W BELLE ISLE RD NE,bus,stop,False,1512.31993609404,0,792,400,3,bus stop hub; no nearby bike lane; covers ~792 residents
+HUB-274,DEKALB INDUSTRIAL WAY @ LAWRENCEVILLE HWY,bus,stop,False,663.3856965747982,0,786,400,3,bus stop hub; no nearby bike lane; covers ~786 residents
+HUB-275,HEADLAND DR @ BEN HILL RD,bus,stop,False,2750.691119311806,0,786,400,3,bus stop hub; no nearby bike lane; covers ~786 residents
+HUB-276,HOLLYWOOD RD @ ALVIN DR,bus,stop,False,839.9783587555218,0,1376,400,3,"bus stop hub; no nearby bike lane; covers ~1,376 residents"
+HUB-277,DONALD L HOLLOWELL PKWY @ KINGS GRANT DR NW,bus,stop,False,1652.0895896556704,0,783,400,3,bus stop hub; no nearby bike lane; covers ~783 residents
+HUB-278,COLUMBIA DR @ MISSIONARY DR (bike lane),bus,bike_lane,False,87.9355862403834,88,781,400,3,bike-lane hub; on bike lane; covers ~781 residents
+HUB-279,N DRUID HILLS RD NE @ 2960,bus,stop,False,1033.882684052708,0,781,400,3,bus stop hub; no nearby bike lane; covers ~781 residents
+HUB-280,MARTIN L KING JR DR NW @ W LAKE AVE SW,bus,stop,False,14.160021122951449,0,780,400,3,bus stop hub; on bike lane; covers ~780 residents
+HUB-281,JOSEPH E LOWERY BLVD @ 841,bus,stop,False,5.261342746756289,0,939,400,3,bus stop hub; on bike lane; covers ~939 residents
+HUB-282,BOULDERCREST DR SE @ ORANGE BLOSSOM TER SE,bus,stop,False,6.602776350047534,0,773,400,3,bus stop hub; on bike lane; covers ~773 residents
+HUB-283,MEMORIAL DR SE @ CANDLER RD SE,bus,stop,False,95.6420971950676,0,772,400,3,bus stop hub; on bike lane; covers ~772 residents
+HUB-284,MARIETTA BLVD @ 2210,bus,stop,False,10.444414795627411,0,771,400,3,bus stop hub; on bike lane; covers ~771 residents
+HUB-285,PRYOR RD SW @ RIDGE AVE SW,bus,stop,False,2.942781547229945,0,1069,400,3,"bus stop hub; on bike lane; covers ~1,069 residents"
+HUB-286,BUFORD HWY NE @ 4725,bus,stop,False,1133.3506374588085,0,768,400,3,bus stop hub; no nearby bike lane; covers ~768 residents
+HUB-287,GLENWOOD AVE SE @ ASHBURTON AVE,bus,stop,False,8.499546780628654,0,768,400,3,bus stop hub; on bike lane; covers ~768 residents
+HUB-288,STOE RD SW @ BUNKER HILL RD SW,bus,stop,False,1853.89030260759,0,973,400,3,bus stop hub; no nearby bike lane; covers ~973 residents
+HUB-289,BUFORD HWY NE @ DERING CIR,bus,stop,False,438.2621980414137,0,841,400,3,bus stop hub; no nearby bike lane; covers ~841 residents
+HUB-290,BOLTON RD NW @ PARROTT AVE,bus,stop,False,227.42254105038285,0,833,400,3,bus stop hub; 227 m from bike lane; covers ~833 residents
+HUB-291,DOGWOOD DR @ NORTH AVE,bus,stop,False,104.02282537361776,0,759,400,3,bus stop hub; 104 m from bike lane; covers ~759 residents
+HUB-292,N DECATUR RD @ SPRINGDALE RD,bus,stop,False,587.5561001068504,0,758,400,3,bus stop hub; no nearby bike lane; covers ~758 residents
+HUB-293,CLEVELAND AVE @ WINBURN TERR,bus,stop,False,121.88385969730643,0,748,400,3,bus stop hub; 122 m from bike lane; covers ~748 residents
+HUB-294,PEACHTREE RD NE @ 4839,bus,stop,False,331.91140736888906,0,745,400,3,bus stop hub; no nearby bike lane; covers ~745 residents
+HUB-295,CONSTITUTION RD SE @ REGIS RD SE,bus,stop,False,884.3678519568732,0,744,400,3,bus stop hub; no nearby bike lane; covers ~744 residents
+HUB-296,CHURCH ST @ 1438,bus,stop,False,215.5650276287967,0,741,400,3,bus stop hub; 216 m from bike lane; covers ~741 residents
+HUB-297,NORTHSIDE DR NW @ 14TH ST NW (bike lane),bus,bike_lane,False,47.85506693212355,48,2208,400,3,"bike-lane hub; on bike lane; covers ~2,208 residents"
+HUB-298,GRESHAM RD SE @ WELLAND AVE SE,bus,stop,False,1837.6330297933046,0,739,400,3,bus stop hub; no nearby bike lane; covers ~739 residents
+HUB-299,GLENWOOD AVE SE @ CLIFTON ST SE,bus,stop,False,15.586637747601756,0,738,400,3,bus stop hub; on bike lane; covers ~738 residents
+HUB-300,CHATTAHOOCHEE AVE NW @ COLLIER RD NW,bus,stop,False,48.739588687426306,0,735,400,3,bus stop hub; on bike lane; covers ~735 residents
+HUB-301,CHAMBLEE STATION - BAY D,bus,stop,False,40.707252211763155,0,734,400,3,bus stop hub; on bike lane; covers ~734 residents
+HUB-302,FRONTAGE RD @ CAMP CREEK PKWY,bus,stop,False,1280.3931767010924,0,734,400,3,bus stop hub; no nearby bike lane; covers ~734 residents
+HUB-303,WASHINGTON RD @ CLOVERHURST DR,bus,stop,False,1063.8406607066047,0,858,400,3,bus stop hub; no nearby bike lane; covers ~858 residents
+HUB-304,JOSEPH E LOWERY BLVD NW @ NORTH AVE NW,bus,stop,False,345.7755366446826,0,941,400,3,bus stop hub; no nearby bike lane; covers ~941 residents
+HUB-305,WASHINGTON RD @ JANICE DR,bus,stop,False,2357.8138702634765,0,1696,400,3,"bus stop hub; no nearby bike lane; covers ~1,696 residents"
+HUB-306,CLIFTON RD NE @ HOUSTON MILL RD NE,bus,stop,False,5.06652846637076,0,1560,400,3,"bus stop hub; on bike lane; covers ~1,560 residents"
+HUB-307,HARLAN RD SW @ PEYTON RD SW,bus,stop,False,1066.4205587643316,0,926,400,3,bus stop hub; no nearby bike lane; covers ~926 residents
+HUB-308,CAMPBELLTON RD SW @ MAXWELL DR SW,bus,stop,False,2287.579554786707,0,723,400,3,bus stop hub; no nearby bike lane; covers ~723 residents
+HUB-309,MARIETTA BLVD NW @ 930,bus,stop,False,8.375603013973794,0,722,400,3,bus stop hub; on bike lane; covers ~722 residents
+HUB-310,BRIARCLIFF RD @ SOUTHLAND VISTA CT,bus,stop,False,851.3888061375437,0,721,400,3,bus stop hub; no nearby bike lane; covers ~721 residents
+HUB-311,HOWELL MILL RD NW @ WOODLEY DR NW,bus,stop,False,1.5462942353950924,0,719,400,3,bus stop hub; on bike lane; covers ~719 residents
+HUB-312,CONSTITUTION RD @ FORREST PARK RD (bike lane),bus,bike_lane,False,50.61144266213169,31,859,400,3,bike-lane hub; on bike lane; covers ~859 residents
+HUB-313,S CANDLER ST @ DOUGHERTY ST,bus,stop,False,157.7083392574984,0,913,400,3,bus stop hub; 158 m from bike lane; covers ~913 residents
+HUB-314,MARTIN L KING JR DR NW @ OLLIE ST NW,bus,stop,False,16.13546972674554,0,2072,400,3,"bus stop hub; on bike lane; covers ~2,072 residents"
+HUB-315,HOGAN RD SW @ STONE RD SW,bus,stop,False,1270.171004454432,0,860,400,3,bus stop hub; no nearby bike lane; covers ~860 residents
+HUB-316,BAKERS FERRY RD @ CANDLELIGHT LN,bus,stop,False,1357.5090916453976,0,895,400,3,bus stop hub; no nearby bike lane; covers ~895 residents
+HUB-317,DELMAR LN NW @ 3345,bus,stop,False,755.2553337348135,0,1744,400,3,"bus stop hub; no nearby bike lane; covers ~1,744 residents"
+HUB-318,N CLIFF VALLEY WAY @ PARK VISTA DR NE,bus,stop,False,467.55772386875657,0,1117,400,3,"bus stop hub; no nearby bike lane; covers ~1,117 residents"
+HUB-319,NORTH DEKALB HEALTH CENTER,bus,stop,False,981.0640467891706,0,705,400,3,bus stop hub; no nearby bike lane; covers ~705 residents
+HUB-320,ROSWELL RD NE @ MYSTIC PL NE,bus,stop,False,823.849812616549,0,700,400,3,bus stop hub; no nearby bike lane; covers ~700 residents
+HUB-321,MT ZION RD SW @ HAPEVILLE RD SW,bus,stop,False,435.87479301162585,0,956,400,3,bus stop hub; no nearby bike lane; covers ~956 residents
+HUB-322,VIRGINIA AVE NE @ 630,bus,stop,False,117.03973608897672,0,1301,400,3,"bus stop hub; 117 m from bike lane; covers ~1,301 residents"
+HUB-323,HAMILTON E HOLMES DR NW @ GODFREY DR,bus,stop,False,469.03649402409775,0,1122,400,3,"bus stop hub; no nearby bike lane; covers ~1,122 residents"
+HUB-324,BEECHER RD SW @ RECTOR DR SW (bike lane),bus,bike_lane,False,34.813875323140515,35,847,400,3,bike-lane hub; on bike lane; covers ~847 residents
+HUB-325,JOSEPH E BOONE BLVD NW @ VINE ST NW,bus,stop,False,2.3706596774729283,0,1720,400,3,"bus stop hub; on bike lane; covers ~1,720 residents"
+HUB-326,JOSEPH E BOONE BLVD NW @ WOODLAWN AVE NW,bus,stop,False,3.2125424692134614,0,801,400,3,bus stop hub; on bike lane; covers ~801 residents
+HUB-327,BROWNS MILL RD SE @ LYDIA DR SE,bus,stop,False,2.9477786225433364,0,684,400,3,bus stop hub; on bike lane; covers ~684 residents
+HUB-328,PIEDMONT RD NE @ CARSON LN NE,bus,stop,False,5.821519050866171,0,1276,400,3,"bus stop hub; on bike lane; covers ~1,276 residents"
+HUB-329,N HIGHLAND AVE NE @ CUMBERLAND RD,bus,stop,False,206.83824559655756,0,908,400,3,bus stop hub; 207 m from bike lane; covers ~908 residents
+HUB-330,HOLLYWOOD RD NW @ LOUISE PL NW,bus,stop,False,647.7279966945566,0,878,400,3,bus stop hub; no nearby bike lane; covers ~878 residents
+HUB-331,DONALD L HOLLOWELL PKWY @ MATILDA PL NW,bus,stop,False,530.0382254400731,0,679,400,3,bus stop hub; no nearby bike lane; covers ~679 residents
+HUB-332,CAMP CREEK PKWY @ AIRPORT DR (bike lane),bus,bike_lane,False,83.06164524816805,83,674,400,3,bike-lane hub; on bike lane; covers ~674 residents
+HUB-333,GRESHAM RD @ CORRAL DR,bus,stop,False,230.64605552347405,0,669,400,3,bus stop hub; 231 m from bike lane; covers ~669 residents
+HUB-334,PIEDMONT RD NE @ WESLEY RD NE,bus,stop,False,564.6818092913243,0,1062,400,3,"bus stop hub; no nearby bike lane; covers ~1,062 residents"
+HUB-335,DONALD L HOLLOWELL PKWY @ AZLEE PL NW,bus,stop,False,1627.5442719959076,0,952,400,3,bus stop hub; no nearby bike lane; covers ~952 residents
+HUB-336,10TH ST @ IMAGE AVE,bus,stop,False,0.5058194226983411,0,1985,400,3,"bus stop hub; on bike lane; covers ~1,985 residents"
+HUB-337,FLAT SHOALS AVE SE @ MILTON PL SE,bus,stop,False,5.115877382458238,0,661,400,3,bus stop hub; on bike lane; covers ~661 residents
+HUB-338,LAVISTA RD NE @ BROOKFOREST DR NE,bus,stop,False,825.2345576128745,0,660,400,3,bus stop hub; no nearby bike lane; covers ~660 residents
+HUB-339,JONESBORO RD SE @ 2980,bus,stop,False,827.0594351253043,0,658,400,3,bus stop hub; no nearby bike lane; covers ~658 residents
+HUB-340,EASTLAND RD SE @ RIPPLEWATER DR SE,bus,stop,False,345.98902537319,0,655,400,3,bus stop hub; no nearby bike lane; covers ~655 residents
+HUB-341,BUFORD HWY @ CHAMBLEE TUCKER RD,bus,stop,False,479.85442307136833,0,709,400,3,bus stop hub; no nearby bike lane; covers ~709 residents
+HUB-342,SUMMERHILL,bus,stop,False,7.835359402928598,0,1074,400,3,"bus stop hub; on bike lane; covers ~1,074 residents"
+HUB-343,CUSTER AVE SE @ KNOB HILL CT SE,bus,stop,False,205.99540813927516,0,644,400,3,bus stop hub; 206 m from bike lane; covers ~644 residents
+HUB-344,MEMORIAL DR SE @ DANIEL AVE SE,bus,stop,False,2.524165898671962,0,644,400,3,bus stop hub; on bike lane; covers ~644 residents
+HUB-345,UNITED AVE @ MORELAND AVE SE,bus,stop,False,84.90658541356386,0,735,400,3,bus stop hub; on bike lane; covers ~735 residents
+HUB-346,ENGLEWOOD AVE SE @ GAULT ST SE,bus,stop,False,202.60715669993516,0,697,400,3,bus stop hub; 203 m from bike lane; covers ~697 residents
+HUB-347,I-85 ACCESS RD NORTH (N.E. EXPY) @ 3185,bus,stop,False,1406.5257342675823,0,694,400,3,bus stop hub; no nearby bike lane; covers ~694 residents
+HUB-348,2ND AVE @ LONGDALE DR,bus,stop,False,1545.8509672922266,0,885,400,3,bus stop hub; no nearby bike lane; covers ~885 residents
+HUB-349,FAIRBURN RD SW @ KENNER DR SW,bus,stop,False,4.615007813532568,0,1382,400,3,"bus stop hub; on bike lane; covers ~1,382 residents"
+HUB-350,MORELAND AVE @ DRUID PL,bus,stop,False,0.8200109463142514,0,1509,400,3,"bus stop hub; on bike lane; covers ~1,509 residents"
+HUB-351,DONALD L HOLLOWELL PKWY @ PIERCE AVE NW,bus,stop,False,81.891398658204,0,631,400,3,bus stop hub; on bike lane; covers ~631 residents
+HUB-352,2ND AVE @ SWAZEY DR,bus,stop,False,242.71555485691482,0,758,400,3,bus stop hub; 243 m from bike lane; covers ~758 residents
+HUB-353,FLAT SHOALS RD @ LEAFWOOD TRL,bus,stop,False,1122.3953251479966,0,629,400,3,bus stop hub; no nearby bike lane; covers ~629 residents
+HUB-354,BUFORD HWY NE @ 2750 (bike lane),bus,bike_lane,False,99.07000096445678,99,1126,400,3,"bike-lane hub; on bike lane; covers ~1,126 residents"
+HUB-355,FAIRBURN RD @ 1075,bus,stop,False,659.3808661972316,0,624,400,3,bus stop hub; no nearby bike lane; covers ~624 residents
+HUB-356,PERRY BLVD NW @ MOORE ST NW,bus,stop,False,925.3230912170337,0,767,400,3,bus stop hub; no nearby bike lane; covers ~767 residents
+HUB-357,STANTON RD @ MEADOW CROSSING,bus,stop,False,1076.5492358718602,0,968,400,3,bus stop hub; no nearby bike lane; covers ~968 residents
+HUB-358,N DECATUR RD NE @ HAYGOOD DR NE (bike lane),bus,bike_lane,False,18.679902747388507,19,690,400,3,bike-lane hub; on bike lane; covers ~690 residents
+HUB-359,GREENBRIAR PKWY SW @ 3268,bus,stop,False,2637.8675219555157,0,1140,400,3,"bus stop hub; no nearby bike lane; covers ~1,140 residents"
+HUB-360,ATLANTA ST @ CANNON CT,bus,stop,False,340.83161224169453,0,618,400,3,bus stop hub; no nearby bike lane; covers ~618 residents
+HUB-361,W LAKE AVE NW @ LAKE CT NW,bus,stop,False,550.435399940817,0,655,400,3,bus stop hub; no nearby bike lane; covers ~655 residents
+HUB-362,MARTIN LUTHER KING J DR @ 2085,bus,stop,False,6.201853222964525,0,614,400,3,bus stop hub; on bike lane; covers ~614 residents
+HUB-363,LEE ST @ WHITE ST,bus,stop,False,1.2233806559645417,0,610,400,3,bus stop hub; on bike lane; covers ~610 residents
+HUB-364,CASCADE AVE SW @ BEECHER ST SW,bus,stop,False,3.7831568213685753,0,1363,400,3,"bus stop hub; on bike lane; covers ~1,363 residents"
+HUB-365,FAIRBURN RD SW @ REDWINE PKWY SW,bus,stop,False,107.58531736488952,0,608,400,3,bus stop hub; 108 m from bike lane; covers ~608 residents
+HUB-366,BEECHER ST @ S GORDON ST,bus,stop,False,541.6620116146153,0,740,400,3,bus stop hub; no nearby bike lane; covers ~740 residents
+HUB-367,PRINCETON LAKES PKWY SW @ REDWINE RD (bike lane),bus,bike_lane,False,39.62084822435782,40,605,400,3,bike-lane hub; on bike lane; covers ~605 residents
+HUB-368,WASHINGTON RD @ PARK ST,bus,stop,False,392.2594013207737,0,715,400,3,bus stop hub; no nearby bike lane; covers ~715 residents
+HUB-369,ROSWELL RD NE @ IVY PKWY NE,bus,stop,False,418.2371333739855,0,605,400,3,bus stop hub; no nearby bike lane; covers ~605 residents
+HUB-370,CASCADE RD SW @ DODSON DR SW,bus,stop,False,2.2038213439530474,0,678,400,3,bus stop hub; on bike lane; covers ~678 residents
+HUB-371,EXECUTIVE PARK DR NE @ ORTHO LN,bus,stop,False,288.514152371251,0,737,400,3,bus stop hub; 289 m from bike lane; covers ~737 residents
+HUB-372,SYLVAN RD @ 3107,bus,stop,False,717.388689545082,0,599,400,3,bus stop hub; no nearby bike lane; covers ~599 residents
+HUB-373,MEMORIAL DR @ DELANO DR,bus,stop,False,831.4653101793625,0,599,400,3,bus stop hub; no nearby bike lane; covers ~599 residents
+HUB-374,CAMPBELLTON RD SW @ STAR MIST DR,bus,stop,False,3070.4629336112807,0,702,400,3,bus stop hub; no nearby bike lane; covers ~702 residents
+HUB-375,METROPOLITAN PKWY SW @ LYNNHAVEN DR SW,bus,stop,False,265.11410596898327,0,598,400,3,bus stop hub; 265 m from bike lane; covers ~598 residents
+HUB-376,ROSWELL RD NE @ WIEUCA RD NE (bike lane),bus,bike_lane,False,60.897252623445304,51,596,400,3,bike-lane hub; on bike lane; covers ~596 residents
+HUB-377,N CLIFF VALLEY WAY @ LAKE BLVD,bus,stop,False,27.291195617984425,0,1780,400,3,"bus stop hub; on bike lane; covers ~1,780 residents"
+HUB-378,PONCE DE LEON AVE NE @ 675,bus,stop,False,13.11668610616828,0,1408,400,3,"bus stop hub; on bike lane; covers ~1,408 residents"
+HUB-379,ROSWELL RD NE @ LAKEMOORE DR,bus,stop,False,638.2792720536772,0,586,400,3,bus stop hub; no nearby bike lane; covers ~586 residents
+HUB-380,CONNALLY DR @ MAIN ST (bike lane),bus,bike_lane,False,84.73905636096465,85,653,400,3,bike-lane hub; on bike lane; covers ~653 residents
+HUB-381,RALPH DAVID ABERNATH BLVD @ ATWOOD S,bus,stop,False,8.378013757222133,0,864,400,3,bus stop hub; on bike lane; covers ~864 residents
+HUB-382,PEYTON PL @ PEYTON RD,bus,stop,False,670.4201376975986,0,880,400,3,bus stop hub; no nearby bike lane; covers ~880 residents
+HUB-383,N DECATUR RD @ WINN WAY,bus,stop,False,445.77244667241513,0,611,400,3,bus stop hub; no nearby bike lane; covers ~611 residents
+HUB-384,BUFORD HWY @ N CLIFF VALLEY  WAY NE,bus,stop,False,291.39401228073035,0,1251,400,3,"bus stop hub; 291 m from bike lane; covers ~1,251 residents"
+HUB-385,CLEVELAND AVE @ ELSINORE ST,bus,stop,False,750.4929497000705,0,676,400,3,bus stop hub; no nearby bike lane; covers ~676 residents
+HUB-386,CLEVELAND AVE @ JONESBORO RD,bus,stop,False,8.280125972189515,0,574,400,3,bus stop hub; on bike lane; covers ~574 residents
+HUB-387,N DRUID HILLS RD @ KNOB HILL DR NE,bus,stop,False,896.2376382392815,0,938,400,3,bus stop hub; no nearby bike lane; covers ~938 residents
+HUB-388,HOWELL MILL RD NW @ 3280,bus,stop,False,2028.1114044624076,0,572,400,3,bus stop hub; no nearby bike lane; covers ~572 residents
+HUB-389,HUFF RD NW @ ELLSWORTH INDUSTRIAL BLVD NW,bus,stop,False,213.1386612299373,0,571,400,3,bus stop hub; 213 m from bike lane; covers ~571 residents
+HUB-390,GLENWOOD RD @ LINE ST,bus,stop,False,967.2336634510428,0,702,400,3,bus stop hub; no nearby bike lane; covers ~702 residents
+HUB-391,BUFORD HWY NE @ CHAMBLEE DUNWOODY RD (bike lane),bus,bike_lane,False,60.044162384049045,60,618,400,3,bike-lane hub; on bike lane; covers ~618 residents
+HUB-392,CAMPBELLTON RD SW @ BARGE RD SW,bus,stop,False,2596.1081378077997,0,1007,400,3,"bus stop hub; no nearby bike lane; covers ~1,007 residents"
+HUB-393,CLAIRMONT RD NE @ NEW PEACHTREE RD,bus,stop,False,184.60932287097648,0,668,400,3,bus stop hub; 185 m from bike lane; covers ~668 residents
+HUB-394,CHURCH ST @ BELL ST,bus,stop,False,2.4499493122898643,0,1056,400,3,"bus stop hub; on bike lane; covers ~1,056 residents"
+HUB-395,VIRGINIA AVE NE @ TODD RD NE,bus,stop,False,1038.0685523740333,0,1245,400,3,"bus stop hub; no nearby bike lane; covers ~1,245 residents"
+HUB-396,HOWELL MILL RD NW @ TRABERT AVE NW,bus,stop,False,0.13006857573270822,0,558,400,3,bus stop hub; on bike lane; covers ~558 residents
+HUB-397,ELLSWORTH INDUSTRIAL BLVD @ 1530,bus,stop,False,137.42331517518815,0,558,400,3,bus stop hub; 137 m from bike lane; covers ~558 residents
+HUB-398,MILTON AVE SE @ 79,bus,stop,False,9.619066378876013,0,940,400,3,bus stop hub; on bike lane; covers ~940 residents
+HUB-399,WILLINGHAM DR @ HARRISON RD,bus,stop,False,5.199961936592428,0,555,400,3,bus stop hub; on bike lane; covers ~555 residents
+HUB-400,CHAMBLEE TUCKER RD @ BAGLEY DR,bus,stop,False,579.5016898201756,0,608,400,3,bus stop hub; no nearby bike lane; covers ~608 residents

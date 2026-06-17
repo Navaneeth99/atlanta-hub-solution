@@ -1,0 +1,13 @@
+# Requirements for the Hub Placement Solution.
+# All packages below are already installed in value/.venv —
+# no re-install needed if you run via the existing venv.
+#
+# Install with: pip install -r requirements.txt
+
+pandas>=2.0
+geopandas>=0.14
+shapely>=2.0
+requests>=2.31
+python-dotenv>=1.0
+folium>=0.16
+pyogrio>=0.7

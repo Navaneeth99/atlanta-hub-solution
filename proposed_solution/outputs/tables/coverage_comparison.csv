@@ -1,0 +1,5 @@
+walk_threshold_min,radius_m,coverage_before_pct,coverage_after_pct,improvement_pp
+10,400,60.4,60.5,0.2
+20,800,82.7,82.7,0.0
+30,1200,90.5,90.5,0.0
+40,1600,94.0,94.0,0.0

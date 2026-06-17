@@ -1,0 +1,15 @@
+# Core data + geospatial stack for the MARTA first/last-mile diagnostic.
+# Tested against Python 3.11+.
+
+pandas>=2.0
+geopandas>=0.14
+shapely>=2.0
+requests>=2.31
+python-dotenv>=1.0
+matplotlib>=3.8
+folium>=0.16
+mapclassify>=2.6          # required by geopandas .explore() / quantile maps
+pyogrio>=0.7             # fast GeoPackage / GeoJSON IO for geopandas
+gtfs-kit>=6.1            # parse MARTA GTFS feed
+census>=0.8.22          # thin wrapper over the Census ACS API
+us>=3.1                 # FIPS helpers for Census queries
